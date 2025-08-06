@@ -1,0 +1,1322 @@
+%CMF
+# %PSECTS Section
+# For each object file, details of its psects are enumerated here.
+# The begining of the section is indicated by %PSECTS.  The first
+# line indicates the name of the first object file, e.g.
+#    $foo.obj
+# Each line that follows describes a psect in that object file, until
+# the next object file.  The lines that describe a psect have the
+# format:
+#    <psect name> <class name> <space> <link address> <load addresses> <length> <delta>
+# All addresses and the length are given in unqualified hexadecimal
+# in delta units.  Any other numeric values are decimal.
+%PSECTS
+$dist/default/debug/hw3_group8.X.debug.o
+cinit CODE 0 31C0 31C0 98 1
+idloc IDLOC 5 200000 200000 8 1
+intcode_body CODE 0 26C0 26C0 292 1
+text0 CODE 0 3714 3714 24 1
+text1 CODE 0 32F0 32F0 94 1
+text2 CODE 0 3384 3384 94 1
+text3 CODE 0 36C6 36C6 28 1
+text4 CODE 0 3588 3588 58 1
+text5 CODE 0 375C 375C 1E 1
+text6 CODE 0 377A 377A 1C 1
+text8 CODE 0 35E0 35E0 58 1
+text9 CODE 0 2AC8 2AC8 120 1
+text10 CODE 0 100C 100C DCE 1
+text11 CODE 0 2BE8 2BE8 102 1
+text12 CODE 0 1DDA 1DDA 596 1
+text13 CODE 0 368E 368E 38 1
+text14 CODE 0 2370 2370 350 1
+text15 CODE 0 2DEC 2DEC EA 1
+text16 CODE 0 3418 3418 94 1
+text17 CODE 0 2CEA 2CEA 102 1
+text18 CODE 0 351E 351E 6A 1
+text19 CODE 0 311C 311C A4 1
+text20 CODE 0 3638 3638 56 1
+text21 CODE 0 2952 2952 176 1
+text22 CODE 0 2ED6 2ED6 D2 1
+text23 CODE 0 306C 306C B0 1
+text24 CODE 0 2FA8 2FA8 C4 1
+text25 CODE 0 3258 3258 98 1
+text26 CODE 0 36EE 36EE 26 1
+text27 CODE 0 34AC 34AC 72 1
+cstackCOMRAM COMRAM 1 1 1 59 1
+cstackBANK0 BANK0 1 60 60 47 1
+cstackBANK1 BANK1 1 1C3 1C3 C 1
+temp COMRAM 1 5F 5F 1 1
+bssBANK0 BANK0 1 A7 A7 39 1
+bssBANK1 BANK1 1 100 100 A0 1
+bssBANK2 BANK2 1 200 200 A0 1
+bssBANK3 BANK3 1 300 300 78 1
+intcode CODE 0 8 8 6 1
+smallconst SMALLCONST 0 1000 1000 C 1
+idataBANK0 CODE 0 3796 3796 13 1
+idataBANK1 CODE 0 3738 3738 23 1
+dataBANK0 BANK0 1 E0 E0 13 1
+dataBANK1 BANK1 1 1A0 1A0 23 1
+bssBIGRAM BIGRAM 1 378 378 190 1
+bssCOMRAM COMRAM 1 5A 5A 5 1
+config CONFIG 4 300000 300000 E 1
+$/tmp/xcXfDbJdI.o
+idloc IDLOC 5 200000 200000 8 1
+init CODE 0 E E 4 1
+reset_vec CODE 0 0 0 4 1
+config CONFIG 4 300000 300000 E 1
+# %UNUSED Section
+# This section enumerates the unused ranges of each CLASS. Each entry
+# is described on a single line as follows:
+#    <class name> <range> <delta>
+# Addresses given in the range are in hexadecimal and units of delta.
+%UNUSED
+RAM F3-FF 1
+RAM 1CF-1FF 1
+RAM 2A0-2FF 1
+RAM 508-F5F 1
+SFR F60-FFF 1
+BANK0 F3-FF 1
+BANK1 1CF-1FF 1
+BANK2 2A0-2FF 1
+BANK5 508-5FF 1
+BANK6 600-6FF 1
+BANK7 700-7FF 1
+BANK8 800-8FF 1
+BANK9 900-9FF 1
+CONST 4-7 1
+CONST 12-FFF 1
+CONST 375B-375B 1
+CONST 37A9-1FFFF 1
+STACK 508-F5F 1
+SMALLCONST 375B-375B 1
+SMALLCONST 37A9-1FFFF 1
+CODE 4-7 1
+CODE 12-FFF 1
+CODE 375B-375B 1
+CODE 37A9-1FFFF 1
+BANK10 A00-AFF 1
+BANK11 B00-BFF 1
+BANK12 C00-CFF 1
+BANK13 D00-DFF 1
+BANK14 E00-EFF 1
+BANK15 F00-F5F 1
+BIGRAM F3-FF 1
+BIGRAM 1CF-1FF 1
+BIGRAM 2A0-2FF 1
+BIGRAM 508-F5F 1
+EEDATA F00000-F003FF 1
+MEDIUMCONST 375B-375B 1
+MEDIUMCONST 37A9-FFFF 1
+MEDIUMCONST 11000-1FFFF 1
+# %LINETAB Section
+# This section enumerates the file/line to address mappings.
+# The beginning of the section is indicated by %LINETAB.
+# The first line indicates the name of the first object file, e.g.
+#   $foo.obj
+# Each line that follows describes a single mapping until the next
+# object file.  Mappings have the following format:
+#    <address> <psect name> <class name> ><line number>:<file name>
+# The address is absolute and given given in unqualified hex 
+# in delta units of the psect. All mappings within an object file
+# are in ascending order of addresses.
+# All other numeric values are in decimal.
+%LINETAB
+$dist/default/debug/hw3_group8.X.debug.o
+8 intcode CODE >2773:/tmp/xcXGAOnNC.s
+8 intcode CODE >591:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+34AC text27 CODE >100:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+34AE text27 CODE >101:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+34B2 text27 CODE >103:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+34BE text27 CODE >106:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+34CA text27 CODE >109:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+34D6 text27 CODE >112:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+34E2 text27 CODE >116:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+351C text27 CODE >117:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+36EE text26 CODE >15:/opt/microchip/xc8/v2.30/pic/sources/c99/common/Umul16.c
+36EE text26 CODE >37:/opt/microchip/xc8/v2.30/pic/sources/c99/common/Umul16.c
+36FA text26 CODE >38:/opt/microchip/xc8/v2.30/pic/sources/c99/common/Umul16.c
+3702 text26 CODE >39:/opt/microchip/xc8/v2.30/pic/sources/c99/common/Umul16.c
+370A text26 CODE >52:/opt/microchip/xc8/v2.30/pic/sources/c99/common/Umul16.c
+3712 text26 CODE >53:/opt/microchip/xc8/v2.30/pic/sources/c99/common/Umul16.c
+3258 text25 CODE >825:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+325A text25 CODE >826:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3268 text25 CODE >827:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3270 text25 CODE >829:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3278 text25 CODE >830:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+32C2 text25 CODE >831:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+32C6 text25 CODE >832:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+32C6 text25 CODE >833:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+32E6 text25 CODE >835:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+32EE text25 CODE >836:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2FA8 text24 CODE >7:/opt/microchip/xc8/v2.30/pic/sources/c99/common/awdiv.c
+2FA8 text24 CODE >13:/opt/microchip/xc8/v2.30/pic/sources/c99/common/awdiv.c
+2FAC text24 CODE >14:/opt/microchip/xc8/v2.30/pic/sources/c99/common/awdiv.c
+2FBA text24 CODE >15:/opt/microchip/xc8/v2.30/pic/sources/c99/common/awdiv.c
+2FC2 text24 CODE >16:/opt/microchip/xc8/v2.30/pic/sources/c99/common/awdiv.c
+2FC6 text24 CODE >18:/opt/microchip/xc8/v2.30/pic/sources/c99/common/awdiv.c
+2FD4 text24 CODE >19:/opt/microchip/xc8/v2.30/pic/sources/c99/common/awdiv.c
+2FDC text24 CODE >20:/opt/microchip/xc8/v2.30/pic/sources/c99/common/awdiv.c
+2FE0 text24 CODE >22:/opt/microchip/xc8/v2.30/pic/sources/c99/common/awdiv.c
+2FE8 text24 CODE >23:/opt/microchip/xc8/v2.30/pic/sources/c99/common/awdiv.c
+2FFA text24 CODE >24:/opt/microchip/xc8/v2.30/pic/sources/c99/common/awdiv.c
+2FFE text24 CODE >25:/opt/microchip/xc8/v2.30/pic/sources/c99/common/awdiv.c
+3002 text24 CODE >26:/opt/microchip/xc8/v2.30/pic/sources/c99/common/awdiv.c
+3008 text24 CODE >27:/opt/microchip/xc8/v2.30/pic/sources/c99/common/awdiv.c
+300A text24 CODE >25:/opt/microchip/xc8/v2.30/pic/sources/c99/common/awdiv.c
+3018 text24 CODE >30:/opt/microchip/xc8/v2.30/pic/sources/c99/common/awdiv.c
+301E text24 CODE >31:/opt/microchip/xc8/v2.30/pic/sources/c99/common/awdiv.c
+3034 text24 CODE >32:/opt/microchip/xc8/v2.30/pic/sources/c99/common/awdiv.c
+303C text24 CODE >33:/opt/microchip/xc8/v2.30/pic/sources/c99/common/awdiv.c
+303E text24 CODE >35:/opt/microchip/xc8/v2.30/pic/sources/c99/common/awdiv.c
+3044 text24 CODE >36:/opt/microchip/xc8/v2.30/pic/sources/c99/common/awdiv.c
+304A text24 CODE >38:/opt/microchip/xc8/v2.30/pic/sources/c99/common/awdiv.c
+305A text24 CODE >39:/opt/microchip/xc8/v2.30/pic/sources/c99/common/awdiv.c
+3062 text24 CODE >40:/opt/microchip/xc8/v2.30/pic/sources/c99/common/awdiv.c
+306A text24 CODE >41:/opt/microchip/xc8/v2.30/pic/sources/c99/common/awdiv.c
+306C text23 CODE >7:/opt/microchip/xc8/v2.30/pic/sources/c99/common/awmod.c
+306C text23 CODE >12:/opt/microchip/xc8/v2.30/pic/sources/c99/common/awmod.c
+3070 text23 CODE >13:/opt/microchip/xc8/v2.30/pic/sources/c99/common/awmod.c
+307E text23 CODE >14:/opt/microchip/xc8/v2.30/pic/sources/c99/common/awmod.c
+3086 text23 CODE >15:/opt/microchip/xc8/v2.30/pic/sources/c99/common/awmod.c
+308A text23 CODE >17:/opt/microchip/xc8/v2.30/pic/sources/c99/common/awmod.c
+3098 text23 CODE >18:/opt/microchip/xc8/v2.30/pic/sources/c99/common/awmod.c
+30A0 text23 CODE >19:/opt/microchip/xc8/v2.30/pic/sources/c99/common/awmod.c
+30B2 text23 CODE >20:/opt/microchip/xc8/v2.30/pic/sources/c99/common/awmod.c
+30B6 text23 CODE >21:/opt/microchip/xc8/v2.30/pic/sources/c99/common/awmod.c
+30BA text23 CODE >22:/opt/microchip/xc8/v2.30/pic/sources/c99/common/awmod.c
+30C0 text23 CODE >23:/opt/microchip/xc8/v2.30/pic/sources/c99/common/awmod.c
+30C2 text23 CODE >21:/opt/microchip/xc8/v2.30/pic/sources/c99/common/awmod.c
+30D0 text23 CODE >26:/opt/microchip/xc8/v2.30/pic/sources/c99/common/awmod.c
+30E6 text23 CODE >27:/opt/microchip/xc8/v2.30/pic/sources/c99/common/awmod.c
+30EE text23 CODE >28:/opt/microchip/xc8/v2.30/pic/sources/c99/common/awmod.c
+30F4 text23 CODE >29:/opt/microchip/xc8/v2.30/pic/sources/c99/common/awmod.c
+30FA text23 CODE >31:/opt/microchip/xc8/v2.30/pic/sources/c99/common/awmod.c
+310A text23 CODE >32:/opt/microchip/xc8/v2.30/pic/sources/c99/common/awmod.c
+3112 text23 CODE >33:/opt/microchip/xc8/v2.30/pic/sources/c99/common/awmod.c
+311A text23 CODE >34:/opt/microchip/xc8/v2.30/pic/sources/c99/common/awmod.c
+2ED6 text22 CODE >858:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2ED6 text22 CODE >859:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2EFA text22 CODE >861:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2F2A text22 CODE >862:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2F46 text22 CODE >865:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2F4A text22 CODE >866:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2F62 text22 CODE >867:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2F72 text22 CODE >868:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2F76 text22 CODE >870:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2F7A text22 CODE >871:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2F92 text22 CODE >872:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2FA2 text22 CODE >873:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2FA6 text22 CODE >874:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2952 text21 CODE >838:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2952 text21 CODE >839:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2976 text21 CODE >841:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2A34 text21 CODE >849:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2A5C text21 CODE >850:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2A78 text21 CODE >851:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2AAA text21 CODE >852:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2ABA text21 CODE >853:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2ABE text21 CODE >854:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2AC6 text21 CODE >855:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3638 text20 CODE >876:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3638 text20 CODE >878:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+364A text20 CODE >879:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+364E text20 CODE >880:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3652 text20 CODE >882:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3652 text20 CODE >885:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3662 text20 CODE >887:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+366E text20 CODE >888:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3672 text20 CODE >890:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3680 text20 CODE >891:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+368C text20 CODE >893:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+311C text19 CODE >7:/opt/microchip/xc8/v2.30/pic/sources/c99/common/__lldiv.c
+311C text19 CODE >13:/opt/microchip/xc8/v2.30/pic/sources/c99/common/__lldiv.c
+312C text19 CODE >14:/opt/microchip/xc8/v2.30/pic/sources/c99/common/__lldiv.c
+3142 text19 CODE >15:/opt/microchip/xc8/v2.30/pic/sources/c99/common/__lldiv.c
+3146 text19 CODE >16:/opt/microchip/xc8/v2.30/pic/sources/c99/common/__lldiv.c
+314A text19 CODE >17:/opt/microchip/xc8/v2.30/pic/sources/c99/common/__lldiv.c
+3154 text19 CODE >18:/opt/microchip/xc8/v2.30/pic/sources/c99/common/__lldiv.c
+3156 text19 CODE >16:/opt/microchip/xc8/v2.30/pic/sources/c99/common/__lldiv.c
+3164 text19 CODE >21:/opt/microchip/xc8/v2.30/pic/sources/c99/common/__lldiv.c
+316E text19 CODE >22:/opt/microchip/xc8/v2.30/pic/sources/c99/common/__lldiv.c
+318C text19 CODE >23:/opt/microchip/xc8/v2.30/pic/sources/c99/common/__lldiv.c
+319C text19 CODE >24:/opt/microchip/xc8/v2.30/pic/sources/c99/common/__lldiv.c
+319E text19 CODE >26:/opt/microchip/xc8/v2.30/pic/sources/c99/common/__lldiv.c
+31A8 text19 CODE >27:/opt/microchip/xc8/v2.30/pic/sources/c99/common/__lldiv.c
+31AE text19 CODE >28:/opt/microchip/xc8/v2.30/pic/sources/c99/common/__lldiv.c
+31AE text19 CODE >29:/opt/microchip/xc8/v2.30/pic/sources/c99/common/__lldiv.c
+31BE text19 CODE >30:/opt/microchip/xc8/v2.30/pic/sources/c99/common/__lldiv.c
+351E text18 CODE >15:/opt/microchip/xc8/v2.30/pic/sources/c99/common/Umul32.c
+351E text18 CODE >119:/opt/microchip/xc8/v2.30/pic/sources/c99/common/Umul32.c
+352E text18 CODE >121:/opt/microchip/xc8/v2.30/pic/sources/c99/common/Umul32.c
+353C text18 CODE >122:/opt/microchip/xc8/v2.30/pic/sources/c99/common/Umul32.c
+354C text18 CODE >123:/opt/microchip/xc8/v2.30/pic/sources/c99/common/Umul32.c
+3556 text18 CODE >124:/opt/microchip/xc8/v2.30/pic/sources/c99/common/Umul32.c
+3560 text18 CODE >125:/opt/microchip/xc8/v2.30/pic/sources/c99/common/Umul32.c
+3576 text18 CODE >128:/opt/microchip/xc8/v2.30/pic/sources/c99/common/Umul32.c
+3586 text18 CODE >129:/opt/microchip/xc8/v2.30/pic/sources/c99/common/Umul32.c
+2CEA text17 CODE >144:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2CEA text17 CODE >145:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2D08 text17 CODE >146:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2D30 text17 CODE >147:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2D60 text17 CODE >148:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2D84 text17 CODE >149:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2DA8 text17 CODE >150:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2DD0 text17 CODE >152:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2DE6 text17 CODE >153:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2DEA text17 CODE >155:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3418 text16 CODE >120:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3418 text16 CODE >121:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3424 text16 CODE >122:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+345C text16 CODE >123:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3480 text16 CODE >125:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+34A2 text16 CODE >126:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+34AA text16 CODE >127:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2DEC text15 CODE >258:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2DEC text15 CODE >259:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2E0A text15 CODE >260:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2E16 text15 CODE >261:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2E56 text15 CODE >262:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2E78 text15 CODE >263:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2EAC text15 CODE >266:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2ECE text15 CODE >267:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2ED4 text15 CODE >269:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2370 text14 CODE >277:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2370 text14 CODE >279:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2374 text14 CODE >284:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2386 text14 CODE >286:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+23A0 text14 CODE >287:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+23BA text14 CODE >289:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+23CE text14 CODE >291:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+23D2 text14 CODE >297:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+23E4 text14 CODE >300:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+23FE text14 CODE >301:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+242C text14 CODE >302:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2446 text14 CODE >305:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+244A text14 CODE >308:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2464 text14 CODE >309:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+247E text14 CODE >311:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2492 text14 CODE >313:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2496 text14 CODE >319:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+24A8 text14 CODE >322:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+24C2 text14 CODE >323:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+24F0 text14 CODE >324:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+250A text14 CODE >327:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2524 text14 CODE >328:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2552 text14 CODE >329:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+256C text14 CODE >331:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2580 text14 CODE >333:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+259C text14 CODE >334:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+25C2 text14 CODE >343:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+25D4 text14 CODE >346:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+25EE text14 CODE >347:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+261C text14 CODE >348:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2636 text14 CODE >351:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2650 text14 CODE >352:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+266A text14 CODE >354:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+267E text14 CODE >356:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2682 text14 CODE >358:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+26BE text14 CODE >359:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+368E text13 CODE >158:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+368E text13 CODE >159:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+36AA text13 CODE >160:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+36BE text13 CODE >161:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+36C4 text13 CODE >163:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1DDA text12 CODE >166:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1DDA text12 CODE >167:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1DF2 text12 CODE >170:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1E14 text12 CODE >173:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1E1C text12 CODE >174:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1E20 text12 CODE >175:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1E24 text12 CODE >177:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1E2C text12 CODE >178:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1E34 text12 CODE >179:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1E8C text12 CODE >180:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1E94 text12 CODE >181:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1E9C text12 CODE >182:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1EA4 text12 CODE >183:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1EA8 text12 CODE >185:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1EC8 text12 CODE >186:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1EDE text12 CODE >187:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1EFE text12 CODE >190:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1F06 text12 CODE >192:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1F64 text12 CODE >194:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1FAC text12 CODE >197:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1FDC text12 CODE >198:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+200C text12 CODE >199:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2030 text12 CODE >200:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2058 text12 CODE >201:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+208C text12 CODE >202:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2090 text12 CODE >204:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2098 text12 CODE >207:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+20A8 text12 CODE >208:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+20AE text12 CODE >209:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+20BA text12 CODE >210:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+20C6 text12 CODE >212:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+20D0 text12 CODE >213:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+20E6 text12 CODE >215:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+20F2 text12 CODE >216:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+20FA text12 CODE >217:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2192 text12 CODE >219:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+21DA text12 CODE >222:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+220A text12 CODE >223:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+223A text12 CODE >224:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+225E text12 CODE >225:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2286 text12 CODE >226:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+22BA text12 CODE >227:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+22BE text12 CODE >229:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+22C6 text12 CODE >232:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+22D6 text12 CODE >233:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+22DC text12 CODE >234:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+22E8 text12 CODE >235:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+22F4 text12 CODE >237:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+22FE text12 CODE >238:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2302 text12 CODE >240:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2322 text12 CODE >241:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2358 text12 CODE >242:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2358 text12 CODE >245:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+236A text12 CODE >246:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+236E text12 CODE >248:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2BE8 text11 CODE >130:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2BE8 text11 CODE >131:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2BF4 text11 CODE >132:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2C2C text11 CODE >134:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2C38 text11 CODE >135:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2C82 text11 CODE >136:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2CBC text11 CODE >137:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2CC2 text11 CODE >138:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2CC6 text11 CODE >140:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2CE8 text11 CODE >141:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+100C text10 CODE >405:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+100C text10 CODE >406:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1092 text10 CODE >407:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1098 text10 CODE >409:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1140 text10 CODE >410:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1146 text10 CODE >412:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+11EE text10 CODE >414:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+124C text10 CODE >415:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1258 text10 CODE >416:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1296 text10 CODE >417:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+129A text10 CODE >419:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+12BC text10 CODE >421:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+12C4 text10 CODE >422:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+12C8 text10 CODE >423:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+12CC text10 CODE >425:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+12D4 text10 CODE >426:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+12DC text10 CODE >427:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+132C text10 CODE >428:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1334 text10 CODE >429:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+133C text10 CODE >430:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1344 text10 CODE >431:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1348 text10 CODE >433:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1368 text10 CODE >434:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+137E text10 CODE >435:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+139E text10 CODE >438:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+13A6 text10 CODE >441:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1404 text10 CODE >443:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1444 text10 CODE >446:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+146C text10 CODE >447:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+149C text10 CODE >448:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+14C0 text10 CODE >449:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+14E8 text10 CODE >450:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+151C text10 CODE >451:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1520 text10 CODE >453:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1528 text10 CODE >456:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1530 text10 CODE >457:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1536 text10 CODE >458:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1542 text10 CODE >459:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+154E text10 CODE >461:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1558 text10 CODE >462:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+156E text10 CODE >464:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+157A text10 CODE >465:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1586 text10 CODE >466:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+161E text10 CODE >467:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+165E text10 CODE >470:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1686 text10 CODE >471:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+16B6 text10 CODE >472:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+16DA text10 CODE >473:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1702 text10 CODE >474:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1736 text10 CODE >475:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+173A text10 CODE >477:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1742 text10 CODE >480:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1748 text10 CODE >481:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1750 text10 CODE >482:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+175C text10 CODE >483:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1768 text10 CODE >485:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1772 text10 CODE >486:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1776 text10 CODE >488:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+17A8 text10 CODE >489:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+17DE text10 CODE >490:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+17DE text10 CODE >493:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+17F0 text10 CODE >494:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1804 text10 CODE >496:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+18A8 text10 CODE >498:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1906 text10 CODE >501:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+190E text10 CODE >502:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1936 text10 CODE >503:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+195E text10 CODE >504:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+19AE text10 CODE >506:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+19B6 text10 CODE >509:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+19CA text10 CODE >510:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+19DE text10 CODE >511:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+19FA text10 CODE >512:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1A52 text10 CODE >513:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1A84 text10 CODE >514:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1AAC text10 CODE >516:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1AB4 text10 CODE >520:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1AC0 text10 CODE >521:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1AC4 text10 CODE >522:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1ACC text10 CODE >526:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1B0C text10 CODE >527:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1B10 text10 CODE >530:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1B18 text10 CODE >531:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1B24 text10 CODE >534:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1B2C text10 CODE >538:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1B34 text10 CODE >539:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1B3C text10 CODE >540:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1BE0 text10 CODE >542:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1C3E text10 CODE >543:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1C4E text10 CODE >544:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1C8E text10 CODE >545:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1C9C text10 CODE >548:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1D54 text10 CODE >549:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1DA4 text10 CODE >551:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1DAC text10 CODE >552:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1DB4 text10 CODE >553:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1DC0 text10 CODE >554:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1DC4 text10 CODE >556:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1DCC text10 CODE >557:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+1DD8 text10 CODE >561:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2AC8 text9 CODE >369:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2AC8 text9 CODE >371:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2AE0 text9 CODE >373:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2AFA text9 CODE >375:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2B08 text9 CODE >376:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2B0A text9 CODE >378:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2B16 text9 CODE >379:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2B24 text9 CODE >380:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2B58 text9 CODE >381:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2B9C text9 CODE >382:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2BAA text9 CODE >383:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2BAC text9 CODE >386:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2BCE text9 CODE >387:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2BD6 text9 CODE >389:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2BDA text9 CODE >391:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2BE6 text9 CODE >393:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+35E0 text8 CODE >569:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+35E0 text8 CODE >571:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+35F2 text8 CODE >573:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3604 text8 CODE >574:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3608 text8 CODE >575:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+361A text8 CODE >577:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3622 text8 CODE >582:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3626 text8 CODE >584:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3634 text8 CODE >585:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3636 text8 CODE >588:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+26C0 intcode_body CODE >591:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+26EA intcode_body CODE >601:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+26F8 intcode_body CODE >602:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+26FC intcode_body CODE >603:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+26FE intcode_body CODE >606:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2712 intcode_body CODE >608:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2724 intcode_body CODE >609:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2728 intcode_body CODE >610:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+273A intcode_body CODE >611:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+275E intcode_body CODE >612:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2770 intcode_body CODE >613:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2782 intcode_body CODE >615:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2792 intcode_body CODE >616:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+279A intcode_body CODE >618:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+279E intcode_body CODE >631:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+27AC intcode_body CODE >633:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+27B0 intcode_body CODE >634:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+27B4 intcode_body CODE >644:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+27C2 intcode_body CODE >645:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+27C4 intcode_body CODE >647:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+27C8 intcode_body CODE >648:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+27CC intcode_body CODE >650:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+27D2 intcode_body CODE >651:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+27DE intcode_body CODE >654:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+27E2 intcode_body CODE >657:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+27F8 intcode_body CODE >658:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2800 intcode_body CODE >659:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2806 intcode_body CODE >662:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2814 intcode_body CODE >663:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2816 intcode_body CODE >666:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+281A intcode_body CODE >667:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+281E intcode_body CODE >670:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2822 intcode_body CODE >671:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2826 intcode_body CODE >679:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2834 intcode_body CODE >680:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2836 intcode_body CODE >681:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+284A intcode_body CODE >684:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+285A intcode_body CODE >685:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+285E intcode_body CODE >686:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2884 intcode_body CODE >687:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2888 intcode_body CODE >688:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+28B0 intcode_body CODE >689:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+28B4 intcode_body CODE >690:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+28DC intcode_body CODE >691:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+28E4 intcode_body CODE >695:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+28F2 intcode_body CODE >697:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+28F4 intcode_body CODE >700:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+28FC intcode_body CODE >702:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+291E intcode_body CODE >703:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2922 intcode_body CODE >707:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+2926 intcode_body CODE >709:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+377A text6 CODE >896:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+377A text6 CODE >897:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+377E text6 CODE >898:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3780 text6 CODE >899:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3782 text6 CODE >900:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3784 text6 CODE >901:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3786 text6 CODE >903:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3788 text6 CODE >904:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+378A text6 CODE >905:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+378C text6 CODE >907:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3790 text6 CODE >908:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3794 text6 CODE >909:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+375C text5 CODE >780:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+375C text5 CODE >782:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3760 text5 CODE >784:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3764 text5 CODE >785:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3768 text5 CODE >786:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+376C text5 CODE >787:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3770 text5 CODE >788:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3774 text5 CODE >794:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3776 text5 CODE >795:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3778 text5 CODE >796:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3588 text4 CODE >711:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3588 text4 CODE >714:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+358A text4 CODE >715:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+358C text4 CODE >723:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3590 text4 CODE >725:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3594 text4 CODE >727:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3596 text4 CODE >728:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+359A text4 CODE >731:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+359E text4 CODE >732:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+35A0 text4 CODE >733:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+35A2 text4 CODE >734:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+35A6 text4 CODE >736:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+35A8 text4 CODE >737:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+35AA text4 CODE >751:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+35AE text4 CODE >753:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+35B2 text4 CODE >754:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+35B6 text4 CODE >756:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+35B8 text4 CODE >757:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+35BA text4 CODE >760:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+35BC text4 CODE >761:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+35BE text4 CODE >762:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+35C0 text4 CODE >764:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+35C2 text4 CODE >765:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+35C4 text4 CODE >766:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+35C8 text4 CODE >767:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+35CA text4 CODE >768:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+35CC text4 CODE >770:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+35D0 text4 CODE >771:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+35D4 text4 CODE >772:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+35D8 text4 CODE >774:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+35DA text4 CODE >775:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+35DC text4 CODE >776:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+35DE text4 CODE >778:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+36C6 text3 CODE >15:/opt/microchip/xc8/v2.30/pic/sources/c99/common/Umul16.c
+36C6 text3 CODE >37:/opt/microchip/xc8/v2.30/pic/sources/c99/common/Umul16.c
+36D4 text3 CODE >38:/opt/microchip/xc8/v2.30/pic/sources/c99/common/Umul16.c
+36DC text3 CODE >39:/opt/microchip/xc8/v2.30/pic/sources/c99/common/Umul16.c
+36E4 text3 CODE >52:/opt/microchip/xc8/v2.30/pic/sources/c99/common/Umul16.c
+36EC text3 CODE >53:/opt/microchip/xc8/v2.30/pic/sources/c99/common/Umul16.c
+3384 text2 CODE >59:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3384 text2 CODE >60:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+338E text2 CODE >61:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3396 text2 CODE >62:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+33D6 text2 CODE >63:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+33F6 text2 CODE >64:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3416 text2 CODE >65:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+32F0 text1 CODE >91:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+32F0 text1 CODE >92:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+32FA text1 CODE >93:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3302 text1 CODE >94:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3342 text1 CODE >95:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3362 text1 CODE >96:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3382 text1 CODE >97:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3714 text0 CODE >913:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3714 text0 CODE >914:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3718 text0 CODE >915:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+371C text0 CODE >918:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3720 text0 CODE >919:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3724 text0 CODE >922:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+372C text0 CODE >924:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3730 text0 CODE >926:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+3730 text0 CODE >928:/home/bs2022/e2580405/embed3/hw3_group8.X/main.c
+31C0 cinit CODE >826:/tmp/xcXGAOnNC.s
+31C0 cinit CODE >828:/tmp/xcXGAOnNC.s
+31C0 cinit CODE >831:/tmp/xcXGAOnNC.s
+31C0 cinit CODE >989:/tmp/xcXGAOnNC.s
+31C2 cinit CODE >990:/tmp/xcXGAOnNC.s
+31C4 cinit CODE >991:/tmp/xcXGAOnNC.s
+31C6 cinit CODE >992:/tmp/xcXGAOnNC.s
+31C8 cinit CODE >993:/tmp/xcXGAOnNC.s
+31CA cinit CODE >994:/tmp/xcXGAOnNC.s
+31CC cinit CODE >995:/tmp/xcXGAOnNC.s
+31D0 cinit CODE >996:/tmp/xcXGAOnNC.s
+31D4 cinit CODE >997:/tmp/xcXGAOnNC.s
+31D4 cinit CODE >998:/tmp/xcXGAOnNC.s
+31D6 cinit CODE >999:/tmp/xcXGAOnNC.s
+31DA cinit CODE >1000:/tmp/xcXGAOnNC.s
+31DC cinit CODE >1001:/tmp/xcXGAOnNC.s
+31DE cinit CODE >1002:/tmp/xcXGAOnNC.s
+31E0 cinit CODE >1006:/tmp/xcXGAOnNC.s
+31E2 cinit CODE >1007:/tmp/xcXGAOnNC.s
+31E4 cinit CODE >1008:/tmp/xcXGAOnNC.s
+31E6 cinit CODE >1009:/tmp/xcXGAOnNC.s
+31E8 cinit CODE >1010:/tmp/xcXGAOnNC.s
+31EA cinit CODE >1011:/tmp/xcXGAOnNC.s
+31EC cinit CODE >1012:/tmp/xcXGAOnNC.s
+31F0 cinit CODE >1013:/tmp/xcXGAOnNC.s
+31F4 cinit CODE >1014:/tmp/xcXGAOnNC.s
+31F4 cinit CODE >1015:/tmp/xcXGAOnNC.s
+31F6 cinit CODE >1016:/tmp/xcXGAOnNC.s
+31FA cinit CODE >1017:/tmp/xcXGAOnNC.s
+31FC cinit CODE >1018:/tmp/xcXGAOnNC.s
+31FE cinit CODE >1019:/tmp/xcXGAOnNC.s
+3200 cinit CODE >1023:/tmp/xcXGAOnNC.s
+3204 cinit CODE >1024:/tmp/xcXGAOnNC.s
+3208 cinit CODE >1025:/tmp/xcXGAOnNC.s
+3208 cinit CODE >1026:/tmp/xcXGAOnNC.s
+320A cinit CODE >1027:/tmp/xcXGAOnNC.s
+320C cinit CODE >1028:/tmp/xcXGAOnNC.s
+320E cinit CODE >1029:/tmp/xcXGAOnNC.s
+3210 cinit CODE >1030:/tmp/xcXGAOnNC.s
+3212 cinit CODE >1031:/tmp/xcXGAOnNC.s
+3214 cinit CODE >1034:/tmp/xcXGAOnNC.s
+3218 cinit CODE >1035:/tmp/xcXGAOnNC.s
+321A cinit CODE >1036:/tmp/xcXGAOnNC.s
+321A cinit CODE >1037:/tmp/xcXGAOnNC.s
+321C cinit CODE >1038:/tmp/xcXGAOnNC.s
+321E cinit CODE >1039:/tmp/xcXGAOnNC.s
+3220 cinit CODE >1042:/tmp/xcXGAOnNC.s
+3224 cinit CODE >1043:/tmp/xcXGAOnNC.s
+3226 cinit CODE >1044:/tmp/xcXGAOnNC.s
+3226 cinit CODE >1045:/tmp/xcXGAOnNC.s
+3228 cinit CODE >1046:/tmp/xcXGAOnNC.s
+322A cinit CODE >1047:/tmp/xcXGAOnNC.s
+322C cinit CODE >1050:/tmp/xcXGAOnNC.s
+3230 cinit CODE >1051:/tmp/xcXGAOnNC.s
+3232 cinit CODE >1052:/tmp/xcXGAOnNC.s
+3232 cinit CODE >1053:/tmp/xcXGAOnNC.s
+3234 cinit CODE >1054:/tmp/xcXGAOnNC.s
+3236 cinit CODE >1055:/tmp/xcXGAOnNC.s
+3238 cinit CODE >1058:/tmp/xcXGAOnNC.s
+323C cinit CODE >1059:/tmp/xcXGAOnNC.s
+323E cinit CODE >1060:/tmp/xcXGAOnNC.s
+323E cinit CODE >1061:/tmp/xcXGAOnNC.s
+3240 cinit CODE >1062:/tmp/xcXGAOnNC.s
+3242 cinit CODE >1063:/tmp/xcXGAOnNC.s
+3244 cinit CODE >1066:/tmp/xcXGAOnNC.s
+3246 cinit CODE >1067:/tmp/xcXGAOnNC.s
+3248 cinit CODE >1068:/tmp/xcXGAOnNC.s
+324A cinit CODE >1069:/tmp/xcXGAOnNC.s
+324C cinit CODE >1070:/tmp/xcXGAOnNC.s
+324E cinit CODE >1076:/tmp/xcXGAOnNC.s
+324E cinit CODE >1078:/tmp/xcXGAOnNC.s
+3250 cinit CODE >1079:/tmp/xcXGAOnNC.s
+3252 cinit CODE >1080:/tmp/xcXGAOnNC.s
+3254 cinit CODE >1081:/tmp/xcXGAOnNC.s
+# %SYMTAB Section
+# An enumeration of all symbols in the program.
+# The beginning of the section is indicated by %SYMTAB.
+# Each line describes a single symbol as follows:
+#    <label> <value> [-]<load-adj> <class> <space> <psect> <file-name>
+# The value and load-adj are both in unqualified hexadecimal.
+# All other numeric values are in decimal.  The load-adj is the
+# quantity one needs to add to the symbol value in order to obtain the load
+# address of the symbol.  This value may be signed. If the symbol
+# was defined in a psect then <psect> will be "-". File-name
+# is the name of the object file in which the symbol was defined.
+%SYMTAB
+___awdiv@counter 5 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+__LdataBANK0 0 0 ABS 0 dataBANK0 dist/default/debug/hw3_group8.X.debug.o
+__LdataBANK1 0 0 ABS 0 dataBANK1 dist/default/debug/hw3_group8.X.debug.o
+__Lmediumconst 0 0 MEDIUMCONST 0 mediumconst dist/default/debug/hw3_group8.X.debug.o
+__Hspace_0 37A9 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+__Hspace_1 508 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+__Hspace_2 0 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+__Hspace_4 60000E 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+process_command@found 72 0 BANK0 1 cstackBANK0 dist/default/debug/hw3_group8.X.debug.o
+process_command@i_810 91 0 BANK0 1 cstackBANK0 dist/default/debug/hw3_group8.X.debug.o
+__HidataBANK0 0 0 ABS 0 idataBANK0 dist/default/debug/hw3_group8.X.debug.o
+__HidataBANK1 0 0 ABS 0 idataBANK1 dist/default/debug/hw3_group8.X.debug.o
+process_command@level 78 0 BANK0 1 cstackBANK0 dist/default/debug/hw3_group8.X.debug.o
+process_command@plate 99 0 BANK0 1 cstackBANK0 dist/default/debug/hw3_group8.X.debug.o
+__size_of_init_adc 0 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+__size_of_init_int 0 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+__size_of_transmitData 0 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+find_parked_car@plate 7 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+__Hibigdata 0 0 CODE 0 ibigdata dist/default/debug/hw3_group8.X.debug.o
+__mediumconst 0 0 MEDIUMCONST 0 mediumconst /tmp/xcXfDbJdI.o
+__Heeprom_data 0 0 EEDATA 0 eeprom_data dist/default/debug/hw3_group8.X.debug.o
+_init_reserved 32F0 0 CODE 0 text1 dist/default/debug/hw3_group8.X.debug.o
+_T1CONbits FCD 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+process_command@lvl_idx 81 0 BANK0 1 cstackBANK0 dist/default/debug/hw3_group8.X.debug.o
+__end_of_level_to_index 351E 0 CODE 0 text27 dist/default/debug/hw3_group8.X.debug.o
+__Lsmallconst 1000 0 SMALLCONST 0 smallconst dist/default/debug/hw3_group8.X.debug.o
+_LATH F90 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+_LATJ F91 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+_PIR1 F9E 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+___sp 0 0 STACK 2 stack /tmp/xcXfDbJdI.o
+_main 3714 0 CODE 0 text0 dist/default/debug/hw3_group8.X.debug.o
+btemp 5F 0 COMRAM 1 temp dist/default/debug/hw3_group8.X.debug.o
+__HbssBIGRAM 0 0 ABS 0 bssBIGRAM dist/default/debug/hw3_group8.X.debug.o
+start E 0 CODE 0 init /tmp/xcXfDbJdI.o
+__size_of___awdiv 0 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+__size_of___awmod 0 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+__size_of_main 0 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+__size_of___lldiv 0 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+__HbssCOMRAM 0 0 ABS 0 bssCOMRAM dist/default/debug/hw3_group8.X.debug.o
+_command_index 5E 0 COMRAM 1 bssCOMRAM dist/default/debug/hw3_group8.X.debug.o
+?___lmul 1 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+?___wmul 1C3 0 BANK1 1 cstackBANK1 dist/default/debug/hw3_group8.X.debug.o
+?_level_to_index 1 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+__end_of_transmitData 3638 0 CODE 0 text8 dist/default/debug/hw3_group8.X.debug.o
+_handle_message_type 2370 0 CODE 0 text14 dist/default/debug/hw3_group8.X.debug.o
+__LidataBANK0 0 0 ABS 0 idataBANK0 dist/default/debug/hw3_group8.X.debug.o
+__LidataBANK1 0 0 ABS 0 idataBANK1 dist/default/debug/hw3_group8.X.debug.o
+handle_message_type@parking_space_msg 30 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+__Hpowerup E 0 CODE 0 powerup dist/default/debug/hw3_group8.X.debug.o
+___awmod@sign E 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+ttemp5 60 0 COMRAM 1 temp dist/default/debug/hw3_group8.X.debug.o
+ttemp6 63 0 COMRAM 1 temp dist/default/debug/hw3_group8.X.debug.o
+ttemp7 67 0 COMRAM 1 temp dist/default/debug/hw3_group8.X.debug.o
+_simulation_state CB 0 BANK0 1 bssBANK0 dist/default/debug/hw3_group8.X.debug.o
+__LbssBIGRAM 0 0 ABS 0 bssBIGRAM dist/default/debug/hw3_group8.X.debug.o
+__size_of_sendMessage 0 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+__accesstop 60 0 ABS 0 - /tmp/xcXfDbJdI.o
+intlevel0 0 0 CODE 0 text /tmp/xcXfDbJdI.o
+intlevel1 0 0 CODE 0 text /tmp/xcXfDbJdI.o
+intlevel2 0 0 CODE 0 text /tmp/xcXfDbJdI.o
+intlevel3 0 0 CODE 0 text /tmp/xcXfDbJdI.o
+__LbssCOMRAM 0 0 ABS 0 bssCOMRAM dist/default/debug/hw3_group8.X.debug.o
+_init_adc 375C 0 CODE 0 text5 dist/default/debug/hw3_group8.X.debug.o
+_init_int 3588 0 CODE 0 text4 dist/default/debug/hw3_group8.X.debug.o
+__LnvFARRAM 0 0 FARRAM 0 nvFARRAM dist/default/debug/hw3_group8.X.debug.o
+wtemp8 60 0 COMRAM 1 temp dist/default/debug/hw3_group8.X.debug.o
+__end_of_get_empty_spaces_for_level 32F0 0 CODE 0 text25 dist/default/debug/hw3_group8.X.debug.o
+__Hifardata 0 0 CODE 0 ifardata dist/default/debug/hw3_group8.X.debug.o
+___awdiv@sign 6 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+__Hclrtext 0 0 ABS 0 clrtext dist/default/debug/hw3_group8.X.debug.o
+__end_of_init_adc 377A 0 CODE 0 text5 dist/default/debug/hw3_group8.X.debug.o
+__end_of_init_int 35E0 0 CODE 0 text4 dist/default/debug/hw3_group8.X.debug.o
+_parking_lot_level F2 0 BANK0 1 dataBANK0 dist/default/debug/hw3_group8.X.debug.o
+__size_of_refresh_display_full 0 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+sendMessage@i 4A 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+___wmul@multiplicand 1C5 0 BANK1 1 cstackBANK1 dist/default/debug/hw3_group8.X.debug.o
+_ADCON0 FC2 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+_ADCON1 FC1 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+_ADCON2 FC0 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+_ADRESH FC4 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+_ADRESL FC3 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+i2___wmul@multiplier 1 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+___awdiv@dividend 1 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+___inthi_sp 0 0 STACK 2 stack /tmp/xcXfDbJdI.o
+___intlo_sp 0 0 STACK 2 stack /tmp/xcXfDbJdI.o
+__size_ofi2___wmul 0 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+_add_to_car_queue 2CEA 0 CODE 0 text17 dist/default/debug/hw3_group8.X.debug.o
+__Hintcode_body 0 0 ABS 0 intcode_body dist/default/debug/hw3_group8.X.debug.o
+__end_of___lmul 3588 0 CODE 0 text18 dist/default/debug/hw3_group8.X.debug.o
+__end_of___wmul 36EE 0 CODE 0 text3 dist/default/debug/hw3_group8.X.debug.o
+__end_of_refresh_display_full 2AC8 0 CODE 0 text21 dist/default/debug/hw3_group8.X.debug.o
+__Lintsave_regs 0 0 BIGRAM 1 intsave_regs dist/default/debug/hw3_group8.X.debug.o
+__size_of_init_reserved 0 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+_TXSTA1bits FAC 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+process_next_car_in_queue@lvl 6C 0 BANK0 1 cstackBANK0 dist/default/debug/hw3_group8.X.debug.o
+__Hmediumconst 0 0 MEDIUMCONST 0 mediumconst dist/default/debug/hw3_group8.X.debug.o
+level_to_index@level 5 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+__Hintcodelo E 0 CODE 0 intcodelo dist/default/debug/hw3_group8.X.debug.o
+___awdiv@divisor 3 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+init_int@dummy 1C3 0 BANK1 1 cstackBANK1 dist/default/debug/hw3_group8.X.debug.o
+__end_of___awdiv 306C 0 CODE 0 text24 dist/default/debug/hw3_group8.X.debug.o
+__end_of___awmod 311C 0 CODE 0 text23 dist/default/debug/hw3_group8.X.debug.o
+_rcvd_chr CD 0 BANK0 1 bssBANK0 dist/default/debug/hw3_group8.X.debug.o
+__end_of___lldiv 31C0 0 CODE 0 text19 dist/default/debug/hw3_group8.X.debug.o
+_INTCON FF2 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+get_empty_spaces_for_level@spot 12 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+__end_of_remove_from_car_queue 36C6 0 CODE 0 text13 dist/default/debug/hw3_group8.X.debug.o
+process_command@duration_ms 74 0 BANK0 1 cstackBANK0 dist/default/debug/hw3_group8.X.debug.o
+__end_of_handle_message_type 26C0 0 CODE 0 text14 dist/default/debug/hw3_group8.X.debug.o
+_INTCON2bits FF1 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+___lldiv@counter D 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+__Lintcodelo E 0 CODE 0 intcodelo dist/default/debug/hw3_group8.X.debug.o
+get_empty_spaces_for_level@count 10 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+__end_of_init_reserved 3384 0 CODE 0 text1 dist/default/debug/hw3_group8.X.debug.o
+_refresh_display_2digits 2ED6 0 CODE 0 text22 dist/default/debug/hw3_group8.X.debug.o
+get_empty_spaces_for_level@level F 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+start_initialization 31C0 0 CODE 0 cinit dist/default/debug/hw3_group8.X.debug.o
+_parked_cars 378 0 BIGRAM 1 bssBIGRAM dist/default/debug/hw3_group8.X.debug.o
+__HnvFARRAM 0 0 FARRAM 0 nvFARRAM dist/default/debug/hw3_group8.X.debug.o
+i2___wmul 36EE 0 CODE 0 text26 dist/default/debug/hw3_group8.X.debug.o
+__end_of_refresh_display_2digits 2FA8 0 CODE 0 text22 dist/default/debug/hw3_group8.X.debug.o
+_message_queue 300 0 BANK3 1 bssBANK3 dist/default/debug/hw3_group8.X.debug.o
+_TRISBbits F93 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+_TRISCbits F94 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+_TRISHbits F99 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+___lldiv@dividend 1 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+_remove_from_car_queue 368E 0 CODE 0 text13 dist/default/debug/hw3_group8.X.debug.o
+process_next_car_in_queue@waiting_car 6E 0 BANK0 1 cstackBANK0 dist/default/debug/hw3_group8.X.debug.o
+get_empty_spaces_for_level@level_idx D 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+___rparam_used 1 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+_RCREG1 FAE 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+_RCSTA1 FAB 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+find_parked_car@i B 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+__end_ofi2___wmul 3714 0 CODE 0 text26 dist/default/debug/hw3_group8.X.debug.o
+__size_of_remove_parked_car 0 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+_SPBRG1 FAF 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+__pcstackBANK0 60 0 BANK0 1 cstackBANK0 dist/default/debug/hw3_group8.X.debug.o
+__pcstackBANK1 1C3 0 BANK1 1 cstackBANK1 dist/default/debug/hw3_group8.X.debug.o
+_total_money AF 0 BANK0 1 bssBANK0 dist/default/debug/hw3_group8.X.debug.o
+_total_ticks B3 0 BANK0 1 bssBANK0 dist/default/debug/hw3_group8.X.debug.o
+_TXREG1 FAD 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+_TXSTA1 FAC 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+_parked_cars_count 5A 0 COMRAM 1 bssCOMRAM dist/default/debug/hw3_group8.X.debug.o
+_enqueueMessage 2DEC 0 CODE 0 text15 dist/default/debug/hw3_group8.X.debug.o
+add_to_car_queue@is_subscribed 9 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+__end_of_add_to_car_queue 2DEC 0 CODE 0 text17 dist/default/debug/hw3_group8.X.debug.o
+_parkinglotlevel F1 0 BANK0 1 dataBANK0 dist/default/debug/hw3_group8.X.debug.o
+handle_message_type@parking_fee_msg 3C 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+__Hbank0 0 0 ABS 0 bank0 dist/default/debug/hw3_group8.X.debug.o
+__Hbank1 0 0 ABS 0 bank1 dist/default/debug/hw3_group8.X.debug.o
+__Hbank2 0 0 ABS 0 bank2 dist/default/debug/hw3_group8.X.debug.o
+__Hbank3 0 0 ABS 0 bank3 dist/default/debug/hw3_group8.X.debug.o
+__Hbank4 0 0 ABS 0 bank4 dist/default/debug/hw3_group8.X.debug.o
+__Hbank5 0 0 ABS 0 bank5 dist/default/debug/hw3_group8.X.debug.o
+__Hbank6 0 0 ABS 0 bank6 dist/default/debug/hw3_group8.X.debug.o
+__Hbank7 0 0 ABS 0 bank7 dist/default/debug/hw3_group8.X.debug.o
+__Hbank8 0 0 ABS 0 bank8 dist/default/debug/hw3_group8.X.debug.o
+__Hbank9 0 0 ABS 0 bank9 dist/default/debug/hw3_group8.X.debug.o
+__Hcinit 0 0 ABS 0 cinit dist/default/debug/hw3_group8.X.debug.o
+__Hconst 0 0 CONST 0 const dist/default/debug/hw3_group8.X.debug.o
+__Hidata 0 0 CODE 0 idata dist/default/debug/hw3_group8.X.debug.o
+__Hidloc 200008 0 IDLOC 5 idloc dist/default/debug/hw3_group8.X.debug.o
+remove_parked_car@i E 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+remove_parked_car@j 10 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+__Hnvbit 0 0 COMRAM 1 nvbit dist/default/debug/hw3_group8.X.debug.o
+__Hparam 0 0 COMRAM 1 rparam dist/default/debug/hw3_group8.X.debug.o
+__Hrdata 0 0 COMRAM 1 rdata dist/default/debug/hw3_group8.X.debug.o
+__Hstack 0 0 STACK 2 stack dist/default/debug/hw3_group8.X.debug.o
+__Htext0 0 0 ABS 0 text0 dist/default/debug/hw3_group8.X.debug.o
+__Htext1 0 0 ABS 0 text1 dist/default/debug/hw3_group8.X.debug.o
+__Htext2 0 0 ABS 0 text2 dist/default/debug/hw3_group8.X.debug.o
+__Htext3 0 0 ABS 0 text3 dist/default/debug/hw3_group8.X.debug.o
+__Htext4 0 0 ABS 0 text4 dist/default/debug/hw3_group8.X.debug.o
+__Htext5 0 0 ABS 0 text5 dist/default/debug/hw3_group8.X.debug.o
+__Htext6 0 0 ABS 0 text6 dist/default/debug/hw3_group8.X.debug.o
+__Htext8 0 0 ABS 0 text8 dist/default/debug/hw3_group8.X.debug.o
+__Htext9 0 0 ABS 0 text9 dist/default/debug/hw3_group8.X.debug.o
+__size_of_add_to_car_queue 0 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+__Hbank10 0 0 ABS 0 bank10 dist/default/debug/hw3_group8.X.debug.o
+__Hbank11 0 0 ABS 0 bank11 dist/default/debug/hw3_group8.X.debug.o
+__Hbank12 0 0 ABS 0 bank12 dist/default/debug/hw3_group8.X.debug.o
+__Hbank13 0 0 ABS 0 bank13 dist/default/debug/hw3_group8.X.debug.o
+__Hbank14 0 0 ABS 0 bank14 dist/default/debug/hw3_group8.X.debug.o
+__Hbank15 0 0 ABS 0 bank15 dist/default/debug/hw3_group8.X.debug.o
+__Hbigbss 0 0 BIGRAM 1 bigbss dist/default/debug/hw3_group8.X.debug.o
+__Hbigram 0 0 ABS 0 bigram dist/default/debug/hw3_group8.X.debug.o
+process_command@parked_car 7B 0 BANK0 1 cstackBANK0 dist/default/debug/hw3_group8.X.debug.o
+__smallconst 1000 0 SMALLCONST 0 smallconst /tmp/xcXfDbJdI.o
+__size_of_get_empty_spaces_for_level 0 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+__Hcomram 0 0 ABS 0 comram dist/default/debug/hw3_group8.X.debug.o
+__Hconfig 30000E 0 CONFIG 4 config dist/default/debug/hw3_group8.X.debug.o
+__Lbank0 0 0 ABS 0 bank0 dist/default/debug/hw3_group8.X.debug.o
+__Lbank1 0 0 ABS 0 bank1 dist/default/debug/hw3_group8.X.debug.o
+__Lbank2 0 0 ABS 0 bank2 dist/default/debug/hw3_group8.X.debug.o
+__Lbank3 0 0 ABS 0 bank3 dist/default/debug/hw3_group8.X.debug.o
+__Lbank4 0 0 ABS 0 bank4 dist/default/debug/hw3_group8.X.debug.o
+__Lbank5 0 0 ABS 0 bank5 dist/default/debug/hw3_group8.X.debug.o
+__Lbank6 0 0 ABS 0 bank6 dist/default/debug/hw3_group8.X.debug.o
+__Lbank7 0 0 ABS 0 bank7 dist/default/debug/hw3_group8.X.debug.o
+__Lbank8 0 0 ABS 0 bank8 dist/default/debug/hw3_group8.X.debug.o
+__Lbank9 0 0 ABS 0 bank9 dist/default/debug/hw3_group8.X.debug.o
+__Lcinit 0 0 ABS 0 cinit dist/default/debug/hw3_group8.X.debug.o
+__Lconst 0 0 CONST 0 const dist/default/debug/hw3_group8.X.debug.o
+__Lidata 0 0 CODE 0 idata dist/default/debug/hw3_group8.X.debug.o
+__Lidloc 0 0 IDLOC 5 idloc dist/default/debug/hw3_group8.X.debug.o
+?_find_parked_car 7 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+__Lnvbit 0 0 COMRAM 1 nvbit dist/default/debug/hw3_group8.X.debug.o
+_display_mode CC 0 BANK0 1 bssBANK0 dist/default/debug/hw3_group8.X.debug.o
+__Lparam 0 0 COMRAM 1 rparam dist/default/debug/hw3_group8.X.debug.o
+__Lrdata 0 0 COMRAM 1 rdata dist/default/debug/hw3_group8.X.debug.o
+__Lstack 0 0 STACK 2 stack dist/default/debug/hw3_group8.X.debug.o
+__Ltext0 0 0 ABS 0 text0 dist/default/debug/hw3_group8.X.debug.o
+__Ltext1 0 0 ABS 0 text1 dist/default/debug/hw3_group8.X.debug.o
+__Ltext2 0 0 ABS 0 text2 dist/default/debug/hw3_group8.X.debug.o
+__Ltext3 0 0 ABS 0 text3 dist/default/debug/hw3_group8.X.debug.o
+__Ltext4 0 0 ABS 0 text4 dist/default/debug/hw3_group8.X.debug.o
+__Ltext5 0 0 ABS 0 text5 dist/default/debug/hw3_group8.X.debug.o
+__Ltext6 0 0 ABS 0 text6 dist/default/debug/hw3_group8.X.debug.o
+__Ltext8 0 0 ABS 0 text8 dist/default/debug/hw3_group8.X.debug.o
+__Ltext9 0 0 ABS 0 text9 dist/default/debug/hw3_group8.X.debug.o
+_car_queue 200 0 BANK2 1 bssBANK2 dist/default/debug/hw3_group8.X.debug.o
+highPriorityISR@prev_rb4 F0 0 BANK0 1 dataBANK0 dist/default/debug/hw3_group8.X.debug.o
+__Hfarbss 0 0 FARRAM 0 farbss dist/default/debug/hw3_group8.X.debug.o
+i2___wmul@product 5 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+__Lintcode_body 0 0 ABS 0 intcode_body dist/default/debug/hw3_group8.X.debug.o
+_PORTBbits F81 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+_sendMessage 2AC8 0 CODE 0 text9 dist/default/debug/hw3_group8.X.debug.o
+refresh_display_full@F5047 A7 0 BANK0 1 bssBANK0 dist/default/debug/hw3_group8.X.debug.o
+_INTCONbits FF2 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+__Habs1 0 0 ABS 0 abs1 dist/default/debug/hw3_group8.X.debug.o
+__end_of_find_parked_car 34AC 0 CODE 0 text16 dist/default/debug/hw3_group8.X.debug.o
+__Hdata 0 0 ABS 0 data dist/default/debug/hw3_group8.X.debug.o
+__Hinit 12 0 CODE 0 init dist/default/debug/hw3_group8.X.debug.o
+__Hrbit 0 0 COMRAM 1 rbit dist/default/debug/hw3_group8.X.debug.o
+__Hrbss 0 0 COMRAM 1 rbss dist/default/debug/hw3_group8.X.debug.o
+__Htemp 60 0 COMRAM 1 temp dist/default/debug/hw3_group8.X.debug.o
+__Htext 0 0 ABS 0 text dist/default/debug/hw3_group8.X.debug.o
+__Labs1 0 0 ABS 0 abs1 dist/default/debug/hw3_group8.X.debug.o
+__Ldata 0 0 ABS 0 data dist/default/debug/hw3_group8.X.debug.o
+__Linit E 0 CODE 0 init dist/default/debug/hw3_group8.X.debug.o
+__Lrbit 0 0 COMRAM 1 rbit dist/default/debug/hw3_group8.X.debug.o
+__Lrbss 0 0 COMRAM 1 rbss dist/default/debug/hw3_group8.X.debug.o
+__Ltemp 5F 0 COMRAM 1 temp dist/default/debug/hw3_group8.X.debug.o
+__Ltext 0 0 ABS 0 text dist/default/debug/hw3_group8.X.debug.o
+___lmul 351E 0 CODE 0 text18 dist/default/debug/hw3_group8.X.debug.o
+___wmul 36C6 0 CODE 0 text3 dist/default/debug/hw3_group8.X.debug.o
+highPriorityISR@curr_rb4 57 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+__LcstackBANK0 0 0 ABS 0 cstackBANK0 dist/default/debug/hw3_group8.X.debug.o
+__LcstackBANK1 0 0 ABS 0 cstackBANK1 dist/default/debug/hw3_group8.X.debug.o
+refresh_display_full@value F 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+int$flags 5F 0 COMRAM 1 temp dist/default/debug/hw3_group8.X.debug.o
+__HcstackCOMRAM 0 0 ABS 0 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+__Hintret 0 0 ABS 0 intret dist/default/debug/hw3_group8.X.debug.o
+__Hirdata 0 0 CODE 0 irdata dist/default/debug/hw3_group8.X.debug.o
+process_command@spot_823 7F 0 BANK0 1 cstackBANK0 dist/default/debug/hw3_group8.X.debug.o
+process_command@is_subscribed 87 0 BANK0 1 cstackBANK0 dist/default/debug/hw3_group8.X.debug.o
+__S0 37A9 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+__S1 508 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+__S2 0 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+__S4 0 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+__S5 0 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+_command_text D0 0 BANK0 1 bssBANK0 dist/default/debug/hw3_group8.X.debug.o
+__size_of_level_to_index 0 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+__end_of_enqueueMessage 2ED6 0 CODE 0 text15 dist/default/debug/hw3_group8.X.debug.o
+_parking_duration BD 0 BANK0 1 bssBANK0 dist/default/debug/hw3_group8.X.debug.o
+_message_queue_head C5 0 BANK0 1 bssBANK0 dist/default/debug/hw3_group8.X.debug.o
+_message_queue_tail C3 0 BANK0 1 bssBANK0 dist/default/debug/hw3_group8.X.debug.o
+__Lbigdata 0 0 BIGRAM 1 bigdata dist/default/debug/hw3_group8.X.debug.o
+__Hnvrram 0 0 COMRAM 1 nvrram dist/default/debug/hw3_group8.X.debug.o
+_get_empty_spaces_for_level 3258 0 CODE 0 text25 dist/default/debug/hw3_group8.X.debug.o
+_current_plate 5C 0 COMRAM 1 bssCOMRAM dist/default/debug/hw3_group8.X.debug.o
+int_func 26C0 0 CODE 0 intcode_body dist/default/debug/hw3_group8.X.debug.o
+process_command@sub_level 89 0 BANK0 1 cstackBANK0 dist/default/debug/hw3_group8.X.debug.o
+process_next_car_in_queue@has_subscription 62 0 BANK0 1 cstackBANK0 dist/default/debug/hw3_group8.X.debug.o
+__Lintentry 0 0 ABS 0 intentry dist/default/debug/hw3_group8.X.debug.o
+___lldiv@divisor 5 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+refresh_display_full@digits 13 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+process_command@buf 4E 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+process_command@len 50 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+process_command@lvl 95 0 BANK0 1 cstackBANK0 dist/default/debug/hw3_group8.X.debug.o
+__Hramtop 1000 0 RAM 0 ramtop dist/default/debug/hw3_group8.X.debug.o
+__end_of_process_command 1DDA 0 CODE 0 text10 dist/default/debug/hw3_group8.X.debug.o
+__Hrparam 0 0 COMRAM 1 rparam dist/default/debug/hw3_group8.X.debug.o
+__end_of_highPriorityISR 2952 0 CODE 0 intcode_body dist/default/debug/hw3_group8.X.debug.o
+__pdataBANK0 E0 0 BANK0 1 dataBANK0 dist/default/debug/hw3_group8.X.debug.o
+__pdataBANK1 1A0 0 BANK1 1 dataBANK1 dist/default/debug/hw3_group8.X.debug.o
+__activetblptr 3 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+process_command@spot 97 0 BANK0 1 cstackBANK0 dist/default/debug/hw3_group8.X.debug.o
+__Hstruct 0 0 COMRAM 1 struct dist/default/debug/hw3_group8.X.debug.o
+process_command@parked 83 0 BANK0 1 cstackBANK0 dist/default/debug/hw3_group8.X.debug.o
+__size_of___lmul 0 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+__size_of___wmul 0 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+__LbssBANK0 0 0 ABS 0 bssBANK0 dist/default/debug/hw3_group8.X.debug.o
+__LbssBANK1 0 0 ABS 0 bssBANK1 dist/default/debug/hw3_group8.X.debug.o
+__LbssBANK2 0 0 ABS 0 bssBANK2 dist/default/debug/hw3_group8.X.debug.o
+__LbssBANK3 0 0 ABS 0 bssBANK3 dist/default/debug/hw3_group8.X.debug.o
+__Htext10 0 0 ABS 0 text10 dist/default/debug/hw3_group8.X.debug.o
+__Htext11 0 0 ABS 0 text11 dist/default/debug/hw3_group8.X.debug.o
+__Htext12 0 0 ABS 0 text12 dist/default/debug/hw3_group8.X.debug.o
+__Htext13 0 0 ABS 0 text13 dist/default/debug/hw3_group8.X.debug.o
+__Htext14 0 0 ABS 0 text14 dist/default/debug/hw3_group8.X.debug.o
+__Htext15 0 0 ABS 0 text15 dist/default/debug/hw3_group8.X.debug.o
+__Htext16 0 0 ABS 0 text16 dist/default/debug/hw3_group8.X.debug.o
+__Htext17 0 0 ABS 0 text17 dist/default/debug/hw3_group8.X.debug.o
+__Htext18 0 0 ABS 0 text18 dist/default/debug/hw3_group8.X.debug.o
+__Htext19 0 0 ABS 0 text19 dist/default/debug/hw3_group8.X.debug.o
+__Htext20 0 0 ABS 0 text20 dist/default/debug/hw3_group8.X.debug.o
+__Htext21 0 0 ABS 0 text21 dist/default/debug/hw3_group8.X.debug.o
+__Htext22 0 0 ABS 0 text22 dist/default/debug/hw3_group8.X.debug.o
+__Htext23 0 0 ABS 0 text23 dist/default/debug/hw3_group8.X.debug.o
+__Htext24 0 0 ABS 0 text24 dist/default/debug/hw3_group8.X.debug.o
+__Htext25 0 0 ABS 0 text25 dist/default/debug/hw3_group8.X.debug.o
+__Htext26 0 0 ABS 0 text26 dist/default/debug/hw3_group8.X.debug.o
+__Htext27 0 0 ABS 0 text27 dist/default/debug/hw3_group8.X.debug.o
+_find_parked_car 3418 0 CODE 0 text16 dist/default/debug/hw3_group8.X.debug.o
+init_reserved@i 1CB 0 BANK1 1 cstackBANK1 dist/default/debug/hw3_group8.X.debug.o
+init_reserved@j 1CD 0 BANK1 1 cstackBANK1 dist/default/debug/hw3_group8.X.debug.o
+?i2___wmul 1 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+__end_of_remove_parked_car 2CEA 0 CODE 0 text11 dist/default/debug/hw3_group8.X.debug.o
+___awmod@counter D 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+_PIE1bits F9D 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+process_next_car_in_queue@parked 60 0 BANK0 1 cstackBANK0 dist/default/debug/hw3_group8.X.debug.o
+display_7segment@empty_count 1D 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+__ptext10 100C 0 CODE 0 text10 dist/default/debug/hw3_group8.X.debug.o
+__ptext11 2BE8 0 CODE 0 text11 dist/default/debug/hw3_group8.X.debug.o
+__ptext12 1DDA 0 CODE 0 text12 dist/default/debug/hw3_group8.X.debug.o
+__ptext13 368E 0 CODE 0 text13 dist/default/debug/hw3_group8.X.debug.o
+__ptext14 2370 0 CODE 0 text14 dist/default/debug/hw3_group8.X.debug.o
+__ptext15 2DEC 0 CODE 0 text15 dist/default/debug/hw3_group8.X.debug.o
+__ptext16 3418 0 CODE 0 text16 dist/default/debug/hw3_group8.X.debug.o
+__ptext17 2CEA 0 CODE 0 text17 dist/default/debug/hw3_group8.X.debug.o
+__ptext18 351E 0 CODE 0 text18 dist/default/debug/hw3_group8.X.debug.o
+__ptext19 311C 0 CODE 0 text19 dist/default/debug/hw3_group8.X.debug.o
+__ptext20 3638 0 CODE 0 text20 dist/default/debug/hw3_group8.X.debug.o
+__ptext21 2952 0 CODE 0 text21 dist/default/debug/hw3_group8.X.debug.o
+__ptext22 2ED6 0 CODE 0 text22 dist/default/debug/hw3_group8.X.debug.o
+__ptext23 306C 0 CODE 0 text23 dist/default/debug/hw3_group8.X.debug.o
+__ptext24 2FA8 0 CODE 0 text24 dist/default/debug/hw3_group8.X.debug.o
+__ptext25 3258 0 CODE 0 text25 dist/default/debug/hw3_group8.X.debug.o
+__ptext26 36EE 0 CODE 0 text26 dist/default/debug/hw3_group8.X.debug.o
+__ptext27 34AC 0 CODE 0 text27 dist/default/debug/hw3_group8.X.debug.o
+_parking_fee BF 0 BANK0 1 bssBANK0 dist/default/debug/hw3_group8.X.debug.o
+_parking_lot 150 0 BANK1 1 bssBANK1 dist/default/debug/hw3_group8.X.debug.o
+init_parking_lot@i 1CB 0 BANK1 1 cstackBANK1 dist/default/debug/hw3_group8.X.debug.o
+init_parking_lot@j 1CD 0 BANK1 1 cstackBANK1 dist/default/debug/hw3_group8.X.debug.o
+___awdiv 2FA8 0 CODE 0 text24 dist/default/debug/hw3_group8.X.debug.o
+___awmod 306C 0 CODE 0 text23 dist/default/debug/hw3_group8.X.debug.o
+__pintcode_body 26C0 0 CODE 0 intcode_body dist/default/debug/hw3_group8.X.debug.o
+___lldiv 311C 0 CODE 0 text19 dist/default/debug/hw3_group8.X.debug.o
+add_to_car_queue@plate 7 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+__Lbank10 0 0 ABS 0 bank10 dist/default/debug/hw3_group8.X.debug.o
+__Lbank11 0 0 ABS 0 bank11 dist/default/debug/hw3_group8.X.debug.o
+__Lbank12 0 0 ABS 0 bank12 dist/default/debug/hw3_group8.X.debug.o
+__Lbank13 0 0 ABS 0 bank13 dist/default/debug/hw3_group8.X.debug.o
+__Lbank14 0 0 ABS 0 bank14 dist/default/debug/hw3_group8.X.debug.o
+__Lbank15 0 0 ABS 0 bank15 dist/default/debug/hw3_group8.X.debug.o
+highPriorityISR@adc_result 58 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+__Lbigbss 0 0 BIGRAM 1 bigbss dist/default/debug/hw3_group8.X.debug.o
+__Lbigram 0 0 ABS 0 bigram dist/default/debug/hw3_group8.X.debug.o
+__end_of_process_next_car_in_queue 2370 0 CODE 0 text12 dist/default/debug/hw3_group8.X.debug.o
+___lmul@multiplier 1 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+__Lcomram 0 0 ABS 0 comram dist/default/debug/hw3_group8.X.debug.o
+__Lconfig 0 0 CONFIG 4 config dist/default/debug/hw3_group8.X.debug.o
+___wmul@multiplier 1C3 0 BANK1 1 cstackBANK1 dist/default/debug/hw3_group8.X.debug.o
+_display_7segment 3638 0 CODE 0 text20 dist/default/debug/hw3_group8.X.debug.o
+_refresh_display_full 2952 0 CODE 0 text21 dist/default/debug/hw3_group8.X.debug.o
+__Lfarbss 0 0 FARRAM 0 farbss dist/default/debug/hw3_group8.X.debug.o
+refresh_display_2digits@value F 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+_init_parking_lot 3384 0 CODE 0 text2 dist/default/debug/hw3_group8.X.debug.o
+__Lfardata 0 0 FARRAM 0 fardata dist/default/debug/hw3_group8.X.debug.o
+_init_7segment 377A 0 CODE 0 text6 dist/default/debug/hw3_group8.X.debug.o
+enqueueMessage@len 11 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+enqueueMessage@msg F 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+stackhi F5F 0 ABS 0 - /tmp/xcXfDbJdI.o
+stacklo 508 0 ABS 0 - /tmp/xcXfDbJdI.o
+_process_command 100C 0 CODE 0 text10 dist/default/debug/hw3_group8.X.debug.o
+__Lintcode 8 0 CODE 0 intcode dist/default/debug/hw3_group8.X.debug.o
+__Lintret 0 0 ABS 0 intret dist/default/debug/hw3_group8.X.debug.o
+_highPriorityISR 8 0 CODE 0 intcode dist/default/debug/hw3_group8.X.debug.o
+__Lirdata 0 0 CODE 0 irdata dist/default/debug/hw3_group8.X.debug.o
+_ADCON0bits FC2 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+_SEGMENT_CODES 1001 0 SMALLCONST 0 smallconst dist/default/debug/hw3_group8.X.debug.o
+__pbssBIGRAM 378 0 BIGRAM 1 bssBIGRAM dist/default/debug/hw3_group8.X.debug.o
+remove_parked_car@plate 7 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+__Lspace_0 0 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+__Lspace_1 0 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+__Lspace_2 0 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+__Lspace_4 0 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+__pbssCOMRAM 5A 0 COMRAM 1 bssCOMRAM dist/default/debug/hw3_group8.X.debug.o
+__HcstackBANK0 0 0 ABS 0 cstackBANK0 dist/default/debug/hw3_group8.X.debug.o
+__HcstackBANK1 0 0 ABS 0 cstackBANK1 dist/default/debug/hw3_group8.X.debug.o
+i2___wmul@multiplicand 3 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+_PIR1bits F9E 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+handle_message_type@reserved_msg 25 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+__LcstackCOMRAM 0 0 ABS 0 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+end_of_initialization 324E 0 CODE 0 cinit dist/default/debug/hw3_group8.X.debug.o
+_hello_chr CE 0 BANK0 1 bssBANK0 dist/default/debug/hw3_group8.X.debug.o
+_hello_ind CF 0 BANK0 1 bssBANK0 dist/default/debug/hw3_group8.X.debug.o
+__Lnvrram 0 0 COMRAM 1 nvrram dist/default/debug/hw3_group8.X.debug.o
+__Hintentry 0 0 ABS 0 intentry dist/default/debug/hw3_group8.X.debug.o
+___awdiv@quotient 7 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+?___awdiv 1 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+?___awmod 9 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+?___lldiv 1 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+__size_of_remove_from_car_queue 0 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+handle_message_type@empty_msg 1D 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+__Hreset_vec 4 0 CODE 0 reset_vec dist/default/debug/hw3_group8.X.debug.o
+__HbssBANK0 0 0 ABS 0 bssBANK0 dist/default/debug/hw3_group8.X.debug.o
+__HbssBANK1 0 0 ABS 0 bssBANK1 dist/default/debug/hw3_group8.X.debug.o
+__HbssBANK2 0 0 ABS 0 bssBANK2 dist/default/debug/hw3_group8.X.debug.o
+__HbssBANK3 0 0 ABS 0 bssBANK3 dist/default/debug/hw3_group8.X.debug.o
+___awmod@dividend 9 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+__Lramtop 1000 0 RAM 0 ramtop dist/default/debug/hw3_group8.X.debug.o
+_remove_parked_car 2BE8 0 CODE 0 text11 dist/default/debug/hw3_group8.X.debug.o
+__Lrparam 0 0 COMRAM 1 rparam dist/default/debug/hw3_group8.X.debug.o
+_queue_size C7 0 BANK0 1 bssBANK0 dist/default/debug/hw3_group8.X.debug.o
+__size_of_find_parked_car 0 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+process_command@plate_808 85 0 BANK0 1 cstackBANK0 dist/default/debug/hw3_group8.X.debug.o
+process_command@plate_821 7D 0 BANK0 1 cstackBANK0 dist/default/debug/hw3_group8.X.debug.o
+__pcinit 31C0 0 CODE 0 cinit dist/default/debug/hw3_group8.X.debug.o
+__ptext0 3714 0 CODE 0 text0 dist/default/debug/hw3_group8.X.debug.o
+__ptext1 32F0 0 CODE 0 text1 dist/default/debug/hw3_group8.X.debug.o
+__ptext2 3384 0 CODE 0 text2 dist/default/debug/hw3_group8.X.debug.o
+__ptext3 36C6 0 CODE 0 text3 dist/default/debug/hw3_group8.X.debug.o
+__ptext4 3588 0 CODE 0 text4 dist/default/debug/hw3_group8.X.debug.o
+__ptext5 375C 0 CODE 0 text5 dist/default/debug/hw3_group8.X.debug.o
+__ptext6 377A 0 CODE 0 text6 dist/default/debug/hw3_group8.X.debug.o
+__ptext8 35E0 0 CODE 0 text8 dist/default/debug/hw3_group8.X.debug.o
+__ptext9 2AC8 0 CODE 0 text9 dist/default/debug/hw3_group8.X.debug.o
+__Lstruct 0 0 COMRAM 1 struct dist/default/debug/hw3_group8.X.debug.o
+process_next_car_in_queue@l 68 0 BANK0 1 cstackBANK0 dist/default/debug/hw3_group8.X.debug.o
+process_next_car_in_queue@s 6A 0 BANK0 1 cstackBANK0 dist/default/debug/hw3_group8.X.debug.o
+__size_of_process_next_car_in_queue 0 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+__Ltext10 0 0 ABS 0 text10 dist/default/debug/hw3_group8.X.debug.o
+__Ltext11 0 0 ABS 0 text11 dist/default/debug/hw3_group8.X.debug.o
+__Ltext12 0 0 ABS 0 text12 dist/default/debug/hw3_group8.X.debug.o
+__Ltext13 0 0 ABS 0 text13 dist/default/debug/hw3_group8.X.debug.o
+__Ltext14 0 0 ABS 0 text14 dist/default/debug/hw3_group8.X.debug.o
+__Ltext15 0 0 ABS 0 text15 dist/default/debug/hw3_group8.X.debug.o
+__Ltext16 0 0 ABS 0 text16 dist/default/debug/hw3_group8.X.debug.o
+__Ltext17 0 0 ABS 0 text17 dist/default/debug/hw3_group8.X.debug.o
+__Ltext18 0 0 ABS 0 text18 dist/default/debug/hw3_group8.X.debug.o
+__Ltext19 0 0 ABS 0 text19 dist/default/debug/hw3_group8.X.debug.o
+__Ltext20 0 0 ABS 0 text20 dist/default/debug/hw3_group8.X.debug.o
+__Ltext21 0 0 ABS 0 text21 dist/default/debug/hw3_group8.X.debug.o
+__Ltext22 0 0 ABS 0 text22 dist/default/debug/hw3_group8.X.debug.o
+__Ltext23 0 0 ABS 0 text23 dist/default/debug/hw3_group8.X.debug.o
+__Ltext24 0 0 ABS 0 text24 dist/default/debug/hw3_group8.X.debug.o
+__Ltext25 0 0 ABS 0 text25 dist/default/debug/hw3_group8.X.debug.o
+__Ltext26 0 0 ABS 0 text26 dist/default/debug/hw3_group8.X.debug.o
+__Ltext27 0 0 ABS 0 text27 dist/default/debug/hw3_group8.X.debug.o
+__ramtop 1000 0 RAM 0 ramtop /tmp/xcXfDbJdI.o
+__Lpowerup E 0 CODE 0 powerup dist/default/debug/hw3_group8.X.debug.o
+__Leeprom_data 0 0 EEDATA 0 eeprom_data dist/default/debug/hw3_group8.X.debug.o
+?_get_empty_spaces_for_level 7 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+_current_spot C1 0 BANK0 1 bssBANK0 dist/default/debug/hw3_group8.X.debug.o
+__size_of_refresh_display_2digits 0 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+__psmallconst 1000 0 SMALLCONST 0 smallconst dist/default/debug/hw3_group8.X.debug.o
+_timer_counter C9 0 BANK0 1 bssBANK0 dist/default/debug/hw3_group8.X.debug.o
+__Lreset_vec 0 0 CODE 0 reset_vec dist/default/debug/hw3_group8.X.debug.o
+handle_message_type@F4982 E0 0 BANK0 1 dataBANK0 dist/default/debug/hw3_group8.X.debug.o
+handle_message_type@F4984 1AC 0 BANK1 1 dataBANK1 dist/default/debug/hw3_group8.X.debug.o
+handle_message_type@F4986 1A0 0 BANK1 1 dataBANK1 dist/default/debug/hw3_group8.X.debug.o
+handle_message_type@F4988 1B8 0 BANK1 1 dataBANK1 dist/default/debug/hw3_group8.X.debug.o
+__end_of_display_7segment 368E 0 CODE 0 text20 dist/default/debug/hw3_group8.X.debug.o
+_car_queue_head B9 0 BANK0 1 bssBANK0 dist/default/debug/hw3_group8.X.debug.o
+_car_queue_size BB 0 BANK0 1 bssBANK0 dist/default/debug/hw3_group8.X.debug.o
+_car_queue_tail B7 0 BANK0 1 bssBANK0 dist/default/debug/hw3_group8.X.debug.o
+_reserved 100 0 BANK1 1 bssBANK1 dist/default/debug/hw3_group8.X.debug.o
+___param_bank 0 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+__Hbigdata 0 0 BIGRAM 1 bigdata dist/default/debug/hw3_group8.X.debug.o
+__end_of_init_parking_lot 3418 0 CODE 0 text2 dist/default/debug/hw3_group8.X.debug.o
+__end_of__initialization 324E 0 CODE 0 cinit dist/default/debug/hw3_group8.X.debug.o
+_empty_spaces EE 0 BANK0 1 dataBANK0 dist/default/debug/hw3_group8.X.debug.o
+___awmod@divisor B 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+__Libigdata 0 0 CODE 0 ibigdata dist/default/debug/hw3_group8.X.debug.o
+__size_of_display_7segment 0 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+__pidataBANK0 3796 0 CODE 0 idataBANK0 dist/default/debug/hw3_group8.X.debug.o
+__pidataBANK1 3738 0 CODE 0 idataBANK1 dist/default/debug/hw3_group8.X.debug.o
+process_command@i 79 0 BANK0 1 cstackBANK0 dist/default/debug/hw3_group8.X.debug.o
+process_command@j 93 0 BANK0 1 cstackBANK0 dist/default/debug/hw3_group8.X.debug.o
+process_command@l 8D 0 BANK0 1 cstackBANK0 dist/default/debug/hw3_group8.X.debug.o
+process_command@s 8F 0 BANK0 1 cstackBANK0 dist/default/debug/hw3_group8.X.debug.o
+__end_of_sendMessage 2BE8 0 CODE 0 text9 dist/default/debug/hw3_group8.X.debug.o
+__Lclrtext 0 0 ABS 0 clrtext dist/default/debug/hw3_group8.X.debug.o
+__size_of_init_parking_lot 0 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+process_next_car_in_queue@sub_level 64 0 BANK0 1 cstackBANK0 dist/default/debug/hw3_group8.X.debug.o
+process_command@sub_spot 8B 0 BANK0 1 cstackBANK0 dist/default/debug/hw3_group8.X.debug.o
+__size_of_process_command 0 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+___lmul@product 9 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+__size_of_init_7segment 0 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+process_next_car_in_queue@sub_spot 66 0 BANK0 1 cstackBANK0 dist/default/debug/hw3_group8.X.debug.o
+__size_of_highPriorityISR 0 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+___lmul@multiplicand 5 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+___lldiv@quotient 9 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+__pcstackCOMRAM 1 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+enqueueMessage@i 15 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+__end_of_main 3738 0 CODE 0 text0 dist/default/debug/hw3_group8.X.debug.o
+__pintcode 8 0 CODE 0 intcode dist/default/debug/hw3_group8.X.debug.o
+_PORTB F81 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+_T0CON FD5 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+_T1CON FCD 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+_TMR0H FD7 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+_TMR0L FD6 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+_TMR1H FCF 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+_TMR1L FCE 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+_TRISH F99 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+_TRISJ F9A 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+__HRAM 0 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+__Hbss 0 0 RAM 1 bss dist/default/debug/hw3_group8.X.debug.o
+__Hram 0 0 ABS 0 ram dist/default/debug/hw3_group8.X.debug.o
+__Hsfr 0 0 ABS 0 sfr dist/default/debug/hw3_group8.X.debug.o
+__LRAM 1 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+__Lbss 0 0 RAM 1 bss dist/default/debug/hw3_group8.X.debug.o
+__Lram 0 0 ABS 0 ram dist/default/debug/hw3_group8.X.debug.o
+__Lsfr 0 0 ABS 0 sfr dist/default/debug/hw3_group8.X.debug.o
+_hello E8 0 BANK0 1 dataBANK0 dist/default/debug/hw3_group8.X.debug.o
+_transmitData 35E0 0 CODE 0 text8 dist/default/debug/hw3_group8.X.debug.o
+__size_of_enqueueMessage 0 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+___extmem_base 20000 0 ABS 0 - /tmp/xcXfDbJdI.o
+handle_message_type@message_code 17 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+_level_to_index 34AC 0 CODE 0 text27 dist/default/debug/hw3_group8.X.debug.o
+__HdataBANK0 0 0 ABS 0 dataBANK0 dist/default/debug/hw3_group8.X.debug.o
+__HdataBANK1 0 0 ABS 0 dataBANK1 dist/default/debug/hw3_group8.X.debug.o
+__end_of_init_7segment 3796 0 CODE 0 text6 dist/default/debug/hw3_group8.X.debug.o
+__initialization 31C0 0 CODE 0 cinit dist/default/debug/hw3_group8.X.debug.o
+_BAUDCON1bits F7E 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+refresh_display_2digits@ones 14 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+refresh_display_2digits@tens 12 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+__pbssBANK0 A7 0 BANK0 1 bssBANK0 dist/default/debug/hw3_group8.X.debug.o
+__pbssBANK1 100 0 BANK1 1 bssBANK1 dist/default/debug/hw3_group8.X.debug.o
+__pbssBANK2 200 0 BANK2 1 bssBANK2 dist/default/debug/hw3_group8.X.debug.o
+__pbssBANK3 300 0 BANK3 1 bssBANK3 dist/default/debug/hw3_group8.X.debug.o
+__end_of_SEGMENT_CODES 100B 0 SMALLCONST 0 smallconst dist/default/debug/hw3_group8.X.debug.o
+__Hfardata 0 0 FARRAM 0 fardata dist/default/debug/hw3_group8.X.debug.o
+___wmul@product 1C7 0 BANK1 1 cstackBANK1 dist/default/debug/hw3_group8.X.debug.o
+__Hsmallconst 100C 0 SMALLCONST 0 smallconst dist/default/debug/hw3_group8.X.debug.o
+refresh_display_full@i 1B 0 COMRAM 1 cstackCOMRAM dist/default/debug/hw3_group8.X.debug.o
+__Lifardata 0 0 CODE 0 ifardata dist/default/debug/hw3_group8.X.debug.o
+process_next_car_in_queue@spot 70 0 BANK0 1 cstackBANK0 dist/default/debug/hw3_group8.X.debug.o
+__size_of_handle_message_type 0 0 ABS 0 - dist/default/debug/hw3_group8.X.debug.o
+__Hintsave_regs 0 0 BIGRAM 1 intsave_regs dist/default/debug/hw3_group8.X.debug.o
+__Hintcode E 0 CODE 0 intcode dist/default/debug/hw3_group8.X.debug.o
+_process_next_car_in_queue 1DDA 0 CODE 0 text12 dist/default/debug/hw3_group8.X.debug.o
+# %SPLITSTAB Section
+# This section enumerates all the psect splits performed by the assembler.
+# The beginning of the section is indicated by %SPLITSTAB.
+# Each line is a record a particular split, where the parent psect is on
+# the left and the child on the right.  Note that a child psect is always
+# split form the top of the parent psect. All splits from a given parent
+# are listed in the order in which they occurred.
+%SPLITSTAB
+# %DABS Section
+# This section contains a table of all usuage of the assember
+# directive DABS in the program. Each line has the following format:
+#   <name> <space> <address> <size>
+# If the DABS was originally labelled then that shall be <name>,
+# otherwise name will be "-".  The <space> number is in decimal.
+# <address> and <size> are in byte units as unqaulified hexadecimal
+%DABS
+# %SEGMENTS Section
+# This sections enumerates the segments of the program.  Each segment
+# is described on a single line as follows:
+#    <name> <space> <link address> <file address> <size> <delta>
+# Addresses and size are in unqualified hexadecimal.  The link address
+# and size are in units of delta. The file address is in units of bytes.
+# All other numeric quantities are in decimal.
+%SEGMENTS
+text5 0 375C 375C 4D 1
+text10 0 100C 100C 274F 1
+cstackCOMRAM 1 1 1 5F 1
+cstackBANK0 1 60 60 93 1
+reset_vec 0 0 0 4 1
+bssBANK1 1 100 100 CF 1
+bssBANK2 1 200 200 A0 1
+bssBANK3 1 300 300 78 1
+intcode 0 8 8 A 1
+smallconst 0 1000 1000 C 1
+bssBIGRAM 1 378 378 190 1
+# %NOTES Section
+# This section contains data of all the note-psects.  The beginning of the section
+# is indicated by %NOTES. The first line indicates the name and decimal
+# byte-length of the first note-psect, e.g.
+#   $codecov_info_hdr 16
+# Each line that follows contains the byte-data of the psect in hexadecimal as a
+# space-separated list. These lines are limited to 16 bytes of data.
+%NOTES

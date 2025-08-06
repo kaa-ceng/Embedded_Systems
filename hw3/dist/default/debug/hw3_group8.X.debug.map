@@ -1,0 +1,1803 @@
+Microchip MPLAB XC8 Compiler V2.30
+
+Linker command line:
+
+-W-3 --edf=/opt/microchip/xc8/v2.30/pic/dat/en_msgs.txt -cn \
+  -h+dist/default/debug/hw3_group8.X.debug.sym \
+  --cmf=dist/default/debug/hw3_group8.X.debug.cmf -z -Q18F8722 \
+  -o/tmp/xcXLbLlab --defsym=__MPLAB_BUILD=1 \
+  -Mdist/default/debug/hw3_group8.X.debug.map -E1 -ver=XC8 Compiler \
+  --acfsm=1493 -ASTACK=0508h-0F5Fh -pstack=STACK -ACODE=00h-01FFFFh \
+  -ACONST=00h-01FFFFh -ASMALLCONST=01000h-010FFhx496 \
+  -AMEDIUMCONST=01000h-0FFFFh,011000h-01FFFFh -ACOMRAM=01h-05Fh \
+  -AABS1=00h-0F5Fh -ABIGRAM=01h-0F5Fh \
+  -ARAM=060h-0FFh,0100h-01FFhx14,0F00h-0F5Fh -ABANK0=060h-0FFh \
+  -ABANK1=0100h-01FFh -ABANK2=0200h-02FFh -ABANK3=0300h-03FFh \
+  -ABANK4=0400h-04FFh -ABANK5=0500h-05FFh -ABANK6=0600h-06FFh \
+  -ABANK7=0700h-07FFh -ABANK8=0800h-08FFh -ABANK9=0900h-09FFh \
+  -ABANK10=0A00h-0AFFh -ABANK11=0B00h-0BFFh -ABANK12=0C00h-0CFFh \
+  -ABANK13=0D00h-0DFFh -ABANK14=0E00h-0EFFh -ABANK15=0F00h-0F5Fh \
+  -ASFR=0F60h-0FFFh -ACONFIG=0300000h-030000Dh -AIDLOC=0200000h-0200007h \
+  -AEEDATA=0F00000h-0F003FFh -peeprom_data=EEDATA \
+  -preset_vec=00h,intcode=08h,intcodelo,powerup,init -pramtop=01000h \
+  -psmallconst=SMALLCONST -pmediumconst=MEDIUMCONST -pconst=CONST \
+  -AFARRAM=00h-00h \
+  -prdata=COMRAM,nvrram=COMRAM,nvbit=COMRAM,rbss=COMRAM,rbit=COMRAM \
+  -pfarbss=FARRAM,fardata=FARRAM,nvFARRAM=FARRAM \
+  -pintsave_regs=BIGRAM,bigbss=BIGRAM,bigdata=BIGRAM -pbss=RAM \
+  -pidata=CODE,irdata=CODE,ibigdata=CODE,ifardata=CODE -prparam=COMRAM \
+  /tmp/xcXfDbJdI.o dist/default/debug/hw3_group8.X.debug.o 
+
+Object code version is 3.11
+
+Machine type is 18F8722
+
+
+
+                Name                               Link     Load   Length Selector   Space Scale
+/tmp/xcXfDbJdI.o
+                idloc                            200000   200000        8        0       5
+                config                           300000   300000        E        0       4
+                init                                  E        E        4        4       0
+                reset_vec                             0        0        4        0       0
+dist/default/debug/hw3_group8.X.debug.o
+                intcode                               8        8        6        4       0
+                idloc                            200000   200000        8        0       5
+                config                           300000   300000        E        0       4
+                temp                                 5F       5F        1        1       1
+                smallconst                         1000     1000        C      800       0
+                text27                             34AC     34AC       72      806       0
+                text26                             36EE     36EE       26      806       0
+                text25                             3258     3258       98      806       0
+                text24                             2FA8     2FA8       C4      806       0
+                text23                             306C     306C       B0      806       0
+                text22                             2ED6     2ED6       D2      806       0
+                text21                             2952     2952      176      806       0
+                text20                             3638     3638       56      806       0
+                text19                             311C     311C       A4      806       0
+                text18                             351E     351E       6A      806       0
+                text17                             2CEA     2CEA      102      806       0
+                text16                             3418     3418       94      806       0
+                text15                             2DEC     2DEC       EA      806       0
+                text14                             2370     2370      350      806       0
+                text13                             368E     368E       38      806       0
+                text12                             1DDA     1DDA      596      806       0
+                text11                             2BE8     2BE8      102      806       0
+                text10                             100C     100C      DCE      806       0
+                text9                              2AC8     2AC8      120      806       0
+                text8                              35E0     35E0       58      806       0
+                intcode_body                       26C0     26C0      292      806       0
+                text6                              377A     377A       1C     1BAE       0
+                text5                              375C     375C       1E     1BAE       0
+                text4                              3588     3588       58      806       0
+                text3                              36C6     36C6       28      806       0
+                text2                              3384     3384       94      806       0
+                text1                              32F0     32F0       94      806       0
+                text0                              3714     3714       24      806       0
+                cstackCOMRAM                          1        1       59        1       1
+                cstackBANK0                          60       60       47       60       1
+                cstackBANK1                         1C3      1C3        C      100       1
+                bssBIGRAM                           378      378      190      378       1
+                bssBANK3                            300      300       78      300       1
+                bssBANK2                            200      200       A0      200       1
+                dataBANK1                           1A0      1A0       23      100       1
+                bssBANK1                            100      100       A0      100       1
+                dataBANK0                            E0       E0       13       60       1
+                bssBANK0                             A7       A7       39       60       1
+                bssCOMRAM                            5A       5A        5        1       1
+                cinit                              31C0     31C0       98      806       0
+                idataBANK1                         3738     3738       23      806       0
+                idataBANK0                         3796     3796       13     1BAE       0
+
+TOTAL           Name                               Link     Load   Length     Space
+        CLASS   STACK          
+
+        CLASS   CODE           
+                intcode                               8        8        6         0
+                init                                  E        E        4         0
+                reset_vec                             0        0        4         0
+                text27                             34AC     34AC       72         0
+                text26                             36EE     36EE       26         0
+                text25                             3258     3258       98         0
+                text24                             2FA8     2FA8       C4         0
+                text23                             306C     306C       B0         0
+                text22                             2ED6     2ED6       D2         0
+                text21                             2952     2952      176         0
+                text20                             3638     3638       56         0
+                text19                             311C     311C       A4         0
+                text18                             351E     351E       6A         0
+                text17                             2CEA     2CEA      102         0
+                text16                             3418     3418       94         0
+                text15                             2DEC     2DEC       EA         0
+                text14                             2370     2370      350         0
+                text13                             368E     368E       38         0
+                text12                             1DDA     1DDA      596         0
+                text11                             2BE8     2BE8      102         0
+                text10                             100C     100C      DCE         0
+                text9                              2AC8     2AC8      120         0
+                text8                              35E0     35E0       58         0
+                intcode_body                       26C0     26C0      292         0
+                text6                              377A     377A       1C         0
+                text5                              375C     375C       1E         0
+                text4                              3588     3588       58         0
+                text3                              36C6     36C6       28         0
+                text2                              3384     3384       94         0
+                text1                              32F0     32F0       94         0
+                text0                              3714     3714       24         0
+                cinit                              31C0     31C0       98         0
+                idataBANK1                         3738     3738       23         0
+                idataBANK0                         3796     3796       13         0
+
+        CLASS   CONST          
+
+        CLASS   SMALLCONST     
+                smallconst                         1000     1000        C         0
+
+        CLASS   MEDIUMCONST    
+
+        CLASS   COMRAM         
+                temp                                 5F       5F        1         1
+                cstackCOMRAM                          1        1       59         1
+                bssCOMRAM                            5A       5A        5         1
+
+        CLASS   ABS1           
+
+        CLASS   BIGRAM         
+                bssBIGRAM                           378      378      190         1
+
+        CLASS   RAM            
+
+        CLASS   BANK0          
+                cstackBANK0                          60       60       47         1
+                dataBANK0                            E0       E0       13         1
+                bssBANK0                             A7       A7       39         1
+
+        CLASS   BANK1          
+                cstackBANK1                         1C3      1C3        C         1
+                dataBANK1                           1A0      1A0       23         1
+                bssBANK1                            100      100       A0         1
+
+        CLASS   BANK2          
+                bssBANK2                            200      200       A0         1
+
+        CLASS   BANK3          
+                bssBANK3                            300      300       78         1
+
+        CLASS   BANK4          
+
+        CLASS   BANK5          
+
+        CLASS   BANK6          
+
+        CLASS   BANK7          
+
+        CLASS   BANK8          
+
+        CLASS   BANK9          
+
+        CLASS   BANK10         
+
+        CLASS   BANK11         
+
+        CLASS   BANK12         
+
+        CLASS   BANK13         
+
+        CLASS   BANK14         
+
+        CLASS   BANK15         
+
+        CLASS   SFR            
+
+        CLASS   CONFIG         
+                config                           300000   300000        E         4
+
+        CLASS   IDLOC          
+                idloc                            200000   200000        8         5
+
+        CLASS   EEDATA         
+
+        CLASS   FARRAM         
+
+
+
+SEGMENTS        Name                           Load    Length   Top    Selector   Space  Class
+
+                bssBANK3                       000300  000078  000378       300       1  BANK3   
+                bssBANK2                       000200  0000A0  0002A0       200       1  BANK2   
+                text5                          00375C  00004D  0037A9      1BAE       0  CODE    
+                text10                         00100C  00274F  00375B       806       0  CODE    
+                bssBIGRAM                      000378  000190  000508       378       1  BIGRAM  
+                bssBANK1                       000100  0000CF  0001CF       100       1  BANK1   
+                reset_vec                      000000  000004  000004         0       0  CODE    
+                smallconst                     001000  00000C  00100C       800       0  SMALLCON
+                intcode                        000008  00000A  000012         4       0  CODE    
+                cstackBANK0                    000060  000093  0000F3        60       1  BANK0   
+                cstackCOMRAM                   000001  00005F  000060         1       1  COMRAM  
+
+
+UNUSED ADDRESS RANGES
+
+        Name                Unused          Largest block    Delta
+        BANK0            0000F3-0000FF                D
+        BANK1            0001CF-0001FF               31
+        BANK10           000A00-000AFF              100
+        BANK11           000B00-000BFF              100
+        BANK12           000C00-000CFF              100
+        BANK13           000D00-000DFF              100
+        BANK14           000E00-000EFF              100
+        BANK15           000F00-000F5F               60
+        BANK2            0002A0-0002FF               60
+        BANK5            000508-0005FF               F8
+        BANK6            000600-0006FF              100
+        BANK7            000700-0007FF              100
+        BANK8            000800-0008FF              100
+        BANK9            000900-0009FF              100
+        BIGRAM           0000F3-0000FF                D
+                         0001CF-0001FF               31
+                         0002A0-0002FF               60
+                         000508-000F5F              A58
+        CODE             000004-000007                4
+                         000012-000FFF              FEE
+                         00375B-00375B                1
+                         0037A9-01FFFF            1C857
+        CONST            000004-000007                4
+                         000012-000FFF              FEE
+                         00375B-00375B                1
+                         0037A9-01FFFF            1C857
+        EEDATA           F00000-F003FF              400
+        MEDIUMCONST      00375B-00375B                1
+                         0037A9-00FFFF             C857
+                         011000-01FFFF             F000
+        RAM              0000F3-0000FF                D
+                         0001CF-0001FF               31
+                         0002A0-0002FF               60
+                         000508-000F5F              100
+        SFR              000F60-000FFF               A0
+        SMALLCONST       00375B-00375B                1
+                         0037A9-01FFFF              100
+        STACK            000508-000F5F              A58
+
+                                  Symbol Table
+
+?___awdiv                                  cstackCOMRAM 000001
+?___awmod                                  cstackCOMRAM 000009
+?___lldiv                                  cstackCOMRAM 000001
+?___lmul                                   cstackCOMRAM 000001
+?___wmul                                   cstackBANK1  0001C3
+?_find_parked_car                          cstackCOMRAM 000007
+?_get_empty_spaces_for_level               cstackCOMRAM 000007
+?_level_to_index                           cstackCOMRAM 000001
+?i2___wmul                                 cstackCOMRAM 000001
+_ADCON0                                    (abs)        000FC2
+_ADCON0bits                                (abs)        000FC2
+_ADCON1                                    (abs)        000FC1
+_ADCON2                                    (abs)        000FC0
+_ADRESH                                    (abs)        000FC4
+_ADRESL                                    (abs)        000FC3
+_BAUDCON1bits                              (abs)        000F7E
+_INTCON                                    (abs)        000FF2
+_INTCON2bits                               (abs)        000FF1
+_INTCONbits                                (abs)        000FF2
+_LATH                                      (abs)        000F90
+_LATJ                                      (abs)        000F91
+_PIE1bits                                  (abs)        000F9D
+_PIR1                                      (abs)        000F9E
+_PIR1bits                                  (abs)        000F9E
+_PORTB                                     (abs)        000F81
+_PORTBbits                                 (abs)        000F81
+_RCREG1                                    (abs)        000FAE
+_RCSTA1                                    (abs)        000FAB
+_SEGMENT_CODES                             smallconst   001001
+_SPBRG1                                    (abs)        000FAF
+_T0CON                                     (abs)        000FD5
+_T1CON                                     (abs)        000FCD
+_T1CONbits                                 (abs)        000FCD
+_TMR0H                                     (abs)        000FD7
+_TMR0L                                     (abs)        000FD6
+_TMR1H                                     (abs)        000FCF
+_TMR1L                                     (abs)        000FCE
+_TRISBbits                                 (abs)        000F93
+_TRISCbits                                 (abs)        000F94
+_TRISH                                     (abs)        000F99
+_TRISHbits                                 (abs)        000F99
+_TRISJ                                     (abs)        000F9A
+_TXREG1                                    (abs)        000FAD
+_TXSTA1                                    (abs)        000FAC
+_TXSTA1bits                                (abs)        000FAC
+__HRAM                                     (abs)        000000
+__Habs1                                    abs1         000000
+__Hbank0                                   bank0        000000
+__Hbank1                                   bank1        000000
+__Hbank10                                  bank10       000000
+__Hbank11                                  bank11       000000
+__Hbank12                                  bank12       000000
+__Hbank13                                  bank13       000000
+__Hbank14                                  bank14       000000
+__Hbank15                                  bank15       000000
+__Hbank2                                   bank2        000000
+__Hbank3                                   bank3        000000
+__Hbank4                                   bank4        000000
+__Hbank5                                   bank5        000000
+__Hbank6                                   bank6        000000
+__Hbank7                                   bank7        000000
+__Hbank8                                   bank8        000000
+__Hbank9                                   bank9        000000
+__Hbigbss                                  bigbss       000000
+__Hbigdata                                 bigdata      000000
+__Hbigram                                  bigram       000000
+__Hbss                                     bss          000000
+__HbssBANK0                                bssBANK0     000000
+__HbssBANK1                                bssBANK1     000000
+__HbssBANK2                                bssBANK2     000000
+__HbssBANK3                                bssBANK3     000000
+__HbssBIGRAM                               bssBIGRAM    000000
+__HbssCOMRAM                               bssCOMRAM    000000
+__Hcinit                                   cinit        000000
+__Hclrtext                                 clrtext      000000
+__Hcomram                                  comram       000000
+__Hconfig                                  config       30000E
+__Hconst                                   const        000000
+__HcstackBANK0                             cstackBANK0  000000
+__HcstackBANK1                             cstackBANK1  000000
+__HcstackCOMRAM                            cstackCOMRAM 000000
+__Hdata                                    data         000000
+__HdataBANK0                               dataBANK0    000000
+__HdataBANK1                               dataBANK1    000000
+__Heeprom_data                             eeprom_data  000000
+__Hfarbss                                  farbss       000000
+__Hfardata                                 fardata      000000
+__Hibigdata                                ibigdata     000000
+__Hidata                                   idata        000000
+__HidataBANK0                              idataBANK0   000000
+__HidataBANK1                              idataBANK1   000000
+__Hidloc                                   idloc        200008
+__Hifardata                                ifardata     000000
+__Hinit                                    init         000012
+__Hintcode                                 intcode      00000E
+__Hintcode_body                            intcode_body 000000
+__Hintcodelo                               intcodelo    00000E
+__Hintentry                                intentry     000000
+__Hintret                                  intret       000000
+__Hintsave_regs                            intsave_regs 000000
+__Hirdata                                  irdata       000000
+__Hmediumconst                             mediumconst  000000
+__HnvFARRAM                                nvFARRAM     000000
+__Hnvbit                                   nvbit        000000
+__Hnvrram                                  nvrram       000000
+__Hparam                                   rparam       000000
+__Hpowerup                                 powerup      00000E
+__Hram                                     ram          000000
+__Hramtop                                  ramtop       001000
+__Hrbit                                    rbit         000000
+__Hrbss                                    rbss         000000
+__Hrdata                                   rdata        000000
+__Hreset_vec                               reset_vec    000004
+__Hrparam                                  rparam       000000
+__Hsfr                                     sfr          000000
+__Hsmallconst                              smallconst   00100C
+__Hspace_0                                 (abs)        0037A9
+__Hspace_1                                 (abs)        000508
+__Hspace_2                                 (abs)        000000
+__Hspace_4                                 (abs)        60000E
+__Hstack                                   stack        000000
+__Hstruct                                  struct       000000
+__Htemp                                    temp         000060
+__Htext                                    text         000000
+__Htext0                                   text0        000000
+__Htext1                                   text1        000000
+__Htext10                                  text10       000000
+__Htext11                                  text11       000000
+__Htext12                                  text12       000000
+__Htext13                                  text13       000000
+__Htext14                                  text14       000000
+__Htext15                                  text15       000000
+__Htext16                                  text16       000000
+__Htext17                                  text17       000000
+__Htext18                                  text18       000000
+__Htext19                                  text19       000000
+__Htext2                                   text2        000000
+__Htext20                                  text20       000000
+__Htext21                                  text21       000000
+__Htext22                                  text22       000000
+__Htext23                                  text23       000000
+__Htext24                                  text24       000000
+__Htext25                                  text25       000000
+__Htext26                                  text26       000000
+__Htext27                                  text27       000000
+__Htext3                                   text3        000000
+__Htext4                                   text4        000000
+__Htext5                                   text5        000000
+__Htext6                                   text6        000000
+__Htext8                                   text8        000000
+__Htext9                                   text9        000000
+__LRAM                                     (abs)        000001
+__Labs1                                    abs1         000000
+__Lbank0                                   bank0        000000
+__Lbank1                                   bank1        000000
+__Lbank10                                  bank10       000000
+__Lbank11                                  bank11       000000
+__Lbank12                                  bank12       000000
+__Lbank13                                  bank13       000000
+__Lbank14                                  bank14       000000
+__Lbank15                                  bank15       000000
+__Lbank2                                   bank2        000000
+__Lbank3                                   bank3        000000
+__Lbank4                                   bank4        000000
+__Lbank5                                   bank5        000000
+__Lbank6                                   bank6        000000
+__Lbank7                                   bank7        000000
+__Lbank8                                   bank8        000000
+__Lbank9                                   bank9        000000
+__Lbigbss                                  bigbss       000000
+__Lbigdata                                 bigdata      000000
+__Lbigram                                  bigram       000000
+__Lbss                                     bss          000000
+__LbssBANK0                                bssBANK0     000000
+__LbssBANK1                                bssBANK1     000000
+__LbssBANK2                                bssBANK2     000000
+__LbssBANK3                                bssBANK3     000000
+__LbssBIGRAM                               bssBIGRAM    000000
+__LbssCOMRAM                               bssCOMRAM    000000
+__Lcinit                                   cinit        000000
+__Lclrtext                                 clrtext      000000
+__Lcomram                                  comram       000000
+__Lconfig                                  config       000000
+__Lconst                                   const        000000
+__LcstackBANK0                             cstackBANK0  000000
+__LcstackBANK1                             cstackBANK1  000000
+__LcstackCOMRAM                            cstackCOMRAM 000000
+__Ldata                                    data         000000
+__LdataBANK0                               dataBANK0    000000
+__LdataBANK1                               dataBANK1    000000
+__Leeprom_data                             eeprom_data  000000
+__Lfarbss                                  farbss       000000
+__Lfardata                                 fardata      000000
+__Libigdata                                ibigdata     000000
+__Lidata                                   idata        000000
+__LidataBANK0                              idataBANK0   000000
+__LidataBANK1                              idataBANK1   000000
+__Lidloc                                   idloc        000000
+__Lifardata                                ifardata     000000
+__Linit                                    init         00000E
+__Lintcode                                 intcode      000008
+__Lintcode_body                            intcode_body 000000
+__Lintcodelo                               intcodelo    00000E
+__Lintentry                                intentry     000000
+__Lintret                                  intret       000000
+__Lintsave_regs                            intsave_regs 000000
+__Lirdata                                  irdata       000000
+__Lmediumconst                             mediumconst  000000
+__LnvFARRAM                                nvFARRAM     000000
+__Lnvbit                                   nvbit        000000
+__Lnvrram                                  nvrram       000000
+__Lparam                                   rparam       000000
+__Lpowerup                                 powerup      00000E
+__Lram                                     ram          000000
+__Lramtop                                  ramtop       001000
+__Lrbit                                    rbit         000000
+__Lrbss                                    rbss         000000
+__Lrdata                                   rdata        000000
+__Lreset_vec                               reset_vec    000000
+__Lrparam                                  rparam       000000
+__Lsfr                                     sfr          000000
+__Lsmallconst                              smallconst   001000
+__Lspace_0                                 (abs)        000000
+__Lspace_1                                 (abs)        000000
+__Lspace_2                                 (abs)        000000
+__Lspace_4                                 (abs)        000000
+__Lstack                                   stack        000000
+__Lstruct                                  struct       000000
+__Ltemp                                    temp         00005F
+__Ltext                                    text         000000
+__Ltext0                                   text0        000000
+__Ltext1                                   text1        000000
+__Ltext10                                  text10       000000
+__Ltext11                                  text11       000000
+__Ltext12                                  text12       000000
+__Ltext13                                  text13       000000
+__Ltext14                                  text14       000000
+__Ltext15                                  text15       000000
+__Ltext16                                  text16       000000
+__Ltext17                                  text17       000000
+__Ltext18                                  text18       000000
+__Ltext19                                  text19       000000
+__Ltext2                                   text2        000000
+__Ltext20                                  text20       000000
+__Ltext21                                  text21       000000
+__Ltext22                                  text22       000000
+__Ltext23                                  text23       000000
+__Ltext24                                  text24       000000
+__Ltext25                                  text25       000000
+__Ltext26                                  text26       000000
+__Ltext27                                  text27       000000
+__Ltext3                                   text3        000000
+__Ltext4                                   text4        000000
+__Ltext5                                   text5        000000
+__Ltext6                                   text6        000000
+__Ltext8                                   text8        000000
+__Ltext9                                   text9        000000
+__S0                                       (abs)        0037A9
+__S1                                       (abs)        000508
+__S2                                       (abs)        000000
+__S4                                       (abs)        000000
+__S5                                       (abs)        000000
+___awdiv                                   text24       002FA8
+___awdiv@counter                           cstackCOMRAM 000005
+___awdiv@dividend                          cstackCOMRAM 000001
+___awdiv@divisor                           cstackCOMRAM 000003
+___awdiv@quotient                          cstackCOMRAM 000007
+___awdiv@sign                              cstackCOMRAM 000006
+___awmod                                   text23       00306C
+___awmod@counter                           cstackCOMRAM 00000D
+___awmod@dividend                          cstackCOMRAM 000009
+___awmod@divisor                           cstackCOMRAM 00000B
+___awmod@sign                              cstackCOMRAM 00000E
+___extmem_base                             (abs)        020000
+___inthi_sp                                stack        000000
+___intlo_sp                                stack        000000
+___lldiv                                   text19       00311C
+___lldiv@counter                           cstackCOMRAM 00000D
+___lldiv@dividend                          cstackCOMRAM 000001
+___lldiv@divisor                           cstackCOMRAM 000005
+___lldiv@quotient                          cstackCOMRAM 000009
+___lmul                                    text18       00351E
+___lmul@multiplicand                       cstackCOMRAM 000005
+___lmul@multiplier                         cstackCOMRAM 000001
+___lmul@product                            cstackCOMRAM 000009
+___param_bank                              (abs)        000000
+___rparam_used                             (abs)        000001
+___sp                                      stack        000000
+___wmul                                    text3        0036C6
+___wmul@multiplicand                       cstackBANK1  0001C5
+___wmul@multiplier                         cstackBANK1  0001C3
+___wmul@product                            cstackBANK1  0001C7
+__accesstop                                (abs)        000060
+__activetblptr                             (abs)        000003
+__end_of_SEGMENT_CODES                     smallconst   00100B
+__end_of___awdiv                           text24       00306C
+__end_of___awmod                           text23       00311C
+__end_of___lldiv                           text19       0031C0
+__end_of___lmul                            text18       003588
+__end_of___wmul                            text3        0036EE
+__end_of__initialization                   cinit        00324E
+__end_of_add_to_car_queue                  text17       002DEC
+__end_of_display_7segment                  text20       00368E
+__end_of_enqueueMessage                    text15       002ED6
+__end_of_find_parked_car                   text16       0034AC
+__end_of_get_empty_spaces_for_level        text25       0032F0
+__end_of_handle_message_type               text14       0026C0
+__end_of_highPriorityISR                   intcode_body 002952
+__end_of_init_7segment                     text6        003796
+__end_of_init_adc                          text5        00377A
+__end_of_init_int                          text4        0035E0
+__end_of_init_parking_lot                  text2        003418
+__end_of_init_reserved                     text1        003384
+__end_of_level_to_index                    text27       00351E
+__end_of_main                              text0        003738
+__end_of_process_command                   text10       001DDA
+__end_of_process_next_car_in_queue         text12       002370
+__end_of_refresh_display_2digits           text22       002FA8
+__end_of_refresh_display_full              text21       002AC8
+__end_of_remove_from_car_queue             text13       0036C6
+__end_of_remove_parked_car                 text11       002CEA
+__end_of_sendMessage                       text9        002BE8
+__end_of_transmitData                      text8        003638
+__end_ofi2___wmul                          text26       003714
+__initialization                           cinit        0031C0
+__mediumconst                              mediumconst  000000
+__pbssBANK0                                bssBANK0     0000A7
+__pbssBANK1                                bssBANK1     000100
+__pbssBANK2                                bssBANK2     000200
+__pbssBANK3                                bssBANK3     000300
+__pbssBIGRAM                               bssBIGRAM    000378
+__pbssCOMRAM                               bssCOMRAM    00005A
+__pcinit                                   cinit        0031C0
+__pcstackBANK0                             cstackBANK0  000060
+__pcstackBANK1                             cstackBANK1  0001C3
+__pcstackCOMRAM                            cstackCOMRAM 000001
+__pdataBANK0                               dataBANK0    0000E0
+__pdataBANK1                               dataBANK1    0001A0
+__pidataBANK0                              idataBANK0   003796
+__pidataBANK1                              idataBANK1   003738
+__pintcode                                 intcode      000008
+__pintcode_body                            intcode_body 0026C0
+__psmallconst                              smallconst   001000
+__ptext0                                   text0        003714
+__ptext1                                   text1        0032F0
+__ptext10                                  text10       00100C
+__ptext11                                  text11       002BE8
+__ptext12                                  text12       001DDA
+__ptext13                                  text13       00368E
+__ptext14                                  text14       002370
+__ptext15                                  text15       002DEC
+__ptext16                                  text16       003418
+__ptext17                                  text17       002CEA
+__ptext18                                  text18       00351E
+__ptext19                                  text19       00311C
+__ptext2                                   text2        003384
+__ptext20                                  text20       003638
+__ptext21                                  text21       002952
+__ptext22                                  text22       002ED6
+__ptext23                                  text23       00306C
+__ptext24                                  text24       002FA8
+__ptext25                                  text25       003258
+__ptext26                                  text26       0036EE
+__ptext27                                  text27       0034AC
+__ptext3                                   text3        0036C6
+__ptext4                                   text4        003588
+__ptext5                                   text5        00375C
+__ptext6                                   text6        00377A
+__ptext8                                   text8        0035E0
+__ptext9                                   text9        002AC8
+__ramtop                                   ramtop       001000
+__size_of___awdiv                          (abs)        000000
+__size_of___awmod                          (abs)        000000
+__size_of___lldiv                          (abs)        000000
+__size_of___lmul                           (abs)        000000
+__size_of___wmul                           (abs)        000000
+__size_of_add_to_car_queue                 (abs)        000000
+__size_of_display_7segment                 (abs)        000000
+__size_of_enqueueMessage                   (abs)        000000
+__size_of_find_parked_car                  (abs)        000000
+__size_of_get_empty_spaces_for_level       (abs)        000000
+__size_of_handle_message_type              (abs)        000000
+__size_of_highPriorityISR                  (abs)        000000
+__size_of_init_7segment                    (abs)        000000
+__size_of_init_adc                         (abs)        000000
+__size_of_init_int                         (abs)        000000
+__size_of_init_parking_lot                 (abs)        000000
+__size_of_init_reserved                    (abs)        000000
+__size_of_level_to_index                   (abs)        000000
+__size_of_main                             (abs)        000000
+__size_of_process_command                  (abs)        000000
+__size_of_process_next_car_in_queue        (abs)        000000
+__size_of_refresh_display_2digits          (abs)        000000
+__size_of_refresh_display_full             (abs)        000000
+__size_of_remove_from_car_queue            (abs)        000000
+__size_of_remove_parked_car                (abs)        000000
+__size_of_sendMessage                      (abs)        000000
+__size_of_transmitData                     (abs)        000000
+__size_ofi2___wmul                         (abs)        000000
+__smallconst                               smallconst   001000
+_add_to_car_queue                          text17       002CEA
+_car_queue                                 bssBANK2     000200
+_car_queue_head                            bssBANK0     0000B9
+_car_queue_size                            bssBANK0     0000BB
+_car_queue_tail                            bssBANK0     0000B7
+_command_index                             bssCOMRAM    00005E
+_command_text                              bssBANK0     0000D0
+_current_plate                             bssCOMRAM    00005C
+_current_spot                              bssBANK0     0000C1
+_display_7segment                          text20       003638
+_display_mode                              bssBANK0     0000CC
+_empty_spaces                              dataBANK0    0000EE
+_enqueueMessage                            text15       002DEC
+_find_parked_car                           text16       003418
+_get_empty_spaces_for_level                text25       003258
+_handle_message_type                       text14       002370
+_hello                                     dataBANK0    0000E8
+_hello_chr                                 bssBANK0     0000CE
+_hello_ind                                 bssBANK0     0000CF
+_highPriorityISR                           intcode      000008
+_init_7segment                             text6        00377A
+_init_adc                                  text5        00375C
+_init_int                                  text4        003588
+_init_parking_lot                          text2        003384
+_init_reserved                             text1        0032F0
+_level_to_index                            text27       0034AC
+_main                                      text0        003714
+_message_queue                             bssBANK3     000300
+_message_queue_head                        bssBANK0     0000C5
+_message_queue_tail                        bssBANK0     0000C3
+_parked_cars                               bssBIGRAM    000378
+_parked_cars_count                         bssCOMRAM    00005A
+_parking_duration                          bssBANK0     0000BD
+_parking_fee                               bssBANK0     0000BF
+_parking_lot                               bssBANK1     000150
+_parking_lot_level                         dataBANK0    0000F2
+_parkinglotlevel                           dataBANK0    0000F1
+_process_command                           text10       00100C
+_process_next_car_in_queue                 text12       001DDA
+_queue_size                                bssBANK0     0000C7
+_rcvd_chr                                  bssBANK0     0000CD
+_refresh_display_2digits                   text22       002ED6
+_refresh_display_full                      text21       002952
+_remove_from_car_queue                     text13       00368E
+_remove_parked_car                         text11       002BE8
+_reserved                                  bssBANK1     000100
+_sendMessage                               text9        002AC8
+_simulation_state                          bssBANK0     0000CB
+_timer_counter                             bssBANK0     0000C9
+_total_money                               bssBANK0     0000AF
+_total_ticks                               bssBANK0     0000B3
+_transmitData                              text8        0035E0
+add_to_car_queue@is_subscribed             cstackCOMRAM 000009
+add_to_car_queue@plate                     cstackCOMRAM 000007
+btemp                                      temp         00005F
+display_7segment@empty_count               cstackCOMRAM 00001D
+end_of_initialization                      cinit        00324E
+enqueueMessage@i                           cstackCOMRAM 000015
+enqueueMessage@len                         cstackCOMRAM 000011
+enqueueMessage@msg                         cstackCOMRAM 00000F
+find_parked_car@i                          cstackCOMRAM 00000B
+find_parked_car@plate                      cstackCOMRAM 000007
+get_empty_spaces_for_level@count           cstackCOMRAM 000010
+get_empty_spaces_for_level@level           cstackCOMRAM 00000F
+get_empty_spaces_for_level@level_idx       cstackCOMRAM 00000D
+get_empty_spaces_for_level@spot            cstackCOMRAM 000012
+handle_message_type@F4982                  dataBANK0    0000E0
+handle_message_type@F4984                  dataBANK1    0001AC
+handle_message_type@F4986                  dataBANK1    0001A0
+handle_message_type@F4988                  dataBANK1    0001B8
+handle_message_type@empty_msg              cstackCOMRAM 00001D
+handle_message_type@message_code           cstackCOMRAM 000017
+handle_message_type@parking_fee_msg        cstackCOMRAM 00003C
+handle_message_type@parking_space_msg      cstackCOMRAM 000030
+handle_message_type@reserved_msg           cstackCOMRAM 000025
+highPriorityISR@adc_result                 cstackCOMRAM 000058
+highPriorityISR@curr_rb4                   cstackCOMRAM 000057
+highPriorityISR@prev_rb4                   dataBANK0    0000F0
+i2___wmul                                  text26       0036EE
+i2___wmul@multiplicand                     cstackCOMRAM 000003
+i2___wmul@multiplier                       cstackCOMRAM 000001
+i2___wmul@product                          cstackCOMRAM 000005
+init_int@dummy                             cstackBANK1  0001C3
+init_parking_lot@i                         cstackBANK1  0001CB
+init_parking_lot@j                         cstackBANK1  0001CD
+init_reserved@i                            cstackBANK1  0001CB
+init_reserved@j                            cstackBANK1  0001CD
+int$flags                                  temp         00005F
+int_func                                   intcode_body 0026C0
+intlevel0                                  text         000000
+intlevel1                                  text         000000
+intlevel2                                  text         000000
+intlevel3                                  text         000000
+level_to_index@level                       cstackCOMRAM 000005
+process_command@buf                        cstackCOMRAM 00004E
+process_command@duration_ms                cstackBANK0  000074
+process_command@found                      cstackBANK0  000072
+process_command@i                          cstackBANK0  000079
+process_command@i_810                      cstackBANK0  000091
+process_command@is_subscribed              cstackBANK0  000087
+process_command@j                          cstackBANK0  000093
+process_command@l                          cstackBANK0  00008D
+process_command@len                        cstackCOMRAM 000050
+process_command@level                      cstackBANK0  000078
+process_command@lvl                        cstackBANK0  000095
+process_command@lvl_idx                    cstackBANK0  000081
+process_command@parked                     cstackBANK0  000083
+process_command@parked_car                 cstackBANK0  00007B
+process_command@plate                      cstackBANK0  000099
+process_command@plate_808                  cstackBANK0  000085
+process_command@plate_821                  cstackBANK0  00007D
+process_command@s                          cstackBANK0  00008F
+process_command@spot                       cstackBANK0  000097
+process_command@spot_823                   cstackBANK0  00007F
+process_command@sub_level                  cstackBANK0  000089
+process_command@sub_spot                   cstackBANK0  00008B
+process_next_car_in_queue@has_subscription cstackBANK0  000062
+process_next_car_in_queue@l                cstackBANK0  000068
+process_next_car_in_queue@lvl              cstackBANK0  00006C
+process_next_car_in_queue@parked           cstackBANK0  000060
+process_next_car_in_queue@s                cstackBANK0  00006A
+process_next_car_in_queue@spot             cstackBANK0  000070
+process_next_car_in_queue@sub_level        cstackBANK0  000064
+process_next_car_in_queue@sub_spot         cstackBANK0  000066
+process_next_car_in_queue@waiting_car      cstackBANK0  00006E
+refresh_display_2digits@ones               cstackCOMRAM 000014
+refresh_display_2digits@tens               cstackCOMRAM 000012
+refresh_display_2digits@value              cstackCOMRAM 00000F
+refresh_display_full@F5047                 bssBANK0     0000A7
+refresh_display_full@digits                cstackCOMRAM 000013
+refresh_display_full@i                     cstackCOMRAM 00001B
+refresh_display_full@value                 cstackCOMRAM 00000F
+remove_parked_car@i                        cstackCOMRAM 00000E
+remove_parked_car@j                        cstackCOMRAM 000010
+remove_parked_car@plate                    cstackCOMRAM 000007
+sendMessage@i                              cstackCOMRAM 00004A
+stackhi                                    (abs)        000F5F
+stacklo                                    (abs)        000508
+start                                      init         00000E
+start_initialization                       cinit        0031C0
+ttemp5                                     temp         000060
+ttemp6                                     temp         000063
+ttemp7                                     temp         000067
+wtemp8                                     temp         000060
+
+
+FUNCTION INFORMATION:
+
+ *************** function _main *****************
+ Defined at:
+		line 913 in file "main.c"
+ Parameters:    Size  Location     Type
+		None
+ Auto vars:     Size  Location     Type
+		None
+ Return value:  Size  Location     Type
+                  1    wreg      void 
+ Registers used:
+		wreg, fsr2l, fsr2h, status,2, status,0, prodl, prodh, cstack
+ Tracked objects:
+		On entry : 
+		On exit  : 
+		Unchanged: 
+ Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7   BANK8   BANK9  BANK10  BANK11  BANK12  BANK13  BANK14  BANK15
+      Params:         0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Locals:         0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Temps:          0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Totals:         0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+Total ram usage:        0 bytes
+ Hardware stack levels required when called:    8
+ This function calls:
+		_init_7segment
+		_init_adc
+		_init_int
+		_init_parking_lot
+		_init_reserved
+ This function is called by:
+		Startup code after reset
+ This function uses a non-reentrant model
+
+
+ *************** function _init_reserved *****************
+ Defined at:
+		line 91 in file "main.c"
+ Parameters:    Size  Location     Type
+		None
+ Auto vars:     Size  Location     Type
+  j               2   10[BANK1 ] int 
+  i               2    8[BANK1 ] int 
+ Return value:  Size  Location     Type
+                  1    wreg      void 
+ Registers used:
+		wreg, fsr2l, fsr2h, status,2, status,0, prodl, prodh, cstack
+ Tracked objects:
+		On entry : 
+		On exit  : 
+		Unchanged: 
+ Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7   BANK8   BANK9  BANK10  BANK11  BANK12  BANK13  BANK14  BANK15
+      Params:         0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Locals:         0       0       4       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Temps:          0       0       2       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Totals:         0       0       6       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+Total ram usage:        6 bytes
+ Hardware stack levels used:    1
+ Hardware stack levels required when called:    7
+ This function calls:
+		___wmul
+ This function is called by:
+		_main
+ This function uses a non-reentrant model
+
+
+ *************** function _init_parking_lot *****************
+ Defined at:
+		line 59 in file "main.c"
+ Parameters:    Size  Location     Type
+		None
+ Auto vars:     Size  Location     Type
+  j               2   10[BANK1 ] int 
+  i               2    8[BANK1 ] int 
+ Return value:  Size  Location     Type
+                  1    wreg      void 
+ Registers used:
+		wreg, fsr2l, fsr2h, status,2, status,0, prodl, prodh, cstack
+ Tracked objects:
+		On entry : 
+		On exit  : 
+		Unchanged: 
+ Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7   BANK8   BANK9  BANK10  BANK11  BANK12  BANK13  BANK14  BANK15
+      Params:         0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Locals:         0       0       4       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Temps:          0       0       2       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Totals:         0       0       6       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+Total ram usage:        6 bytes
+ Hardware stack levels used:    1
+ Hardware stack levels required when called:    7
+ This function calls:
+		___wmul
+ This function is called by:
+		_main
+ This function uses a non-reentrant model
+
+
+ *************** function ___wmul *****************
+ Defined at:
+		line 15 in file "/opt/microchip/xc8/v2.30/pic/sources/c99/common/Umul16.c"
+ Parameters:    Size  Location     Type
+  multiplier      2    0[BANK1 ] unsigned int 
+  multiplicand    2    2[BANK1 ] unsigned int 
+ Auto vars:     Size  Location     Type
+  product         2    4[BANK1 ] unsigned int 
+ Return value:  Size  Location     Type
+                  2    0[BANK1 ] unsigned int 
+ Registers used:
+		wreg, status,2, status,0, prodl, prodh
+ Tracked objects:
+		On entry : 
+		On exit  : 
+		Unchanged: 
+ Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7   BANK8   BANK9  BANK10  BANK11  BANK12  BANK13  BANK14  BANK15
+      Params:         0       0       4       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Locals:         0       0       2       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Temps:          0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Totals:         0       0       6       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+Total ram usage:        6 bytes
+ Hardware stack levels used:    1
+ Hardware stack levels required when called:    6
+ This function calls:
+		Nothing
+ This function is called by:
+		_init_parking_lot
+		_init_reserved
+ This function uses a non-reentrant model
+
+
+ *************** function _init_int *****************
+ Defined at:
+		line 711 in file "main.c"
+ Parameters:    Size  Location     Type
+		None
+ Auto vars:     Size  Location     Type
+  dummy           1    0[BANK1 ] volatile unsigned char 
+ Return value:  Size  Location     Type
+                  1    wreg      void 
+ Registers used:
+		wreg, status,2
+ Tracked objects:
+		On entry : 
+		On exit  : 
+		Unchanged: 
+ Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7   BANK8   BANK9  BANK10  BANK11  BANK12  BANK13  BANK14  BANK15
+      Params:         0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Locals:         0       0       1       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Temps:          0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Totals:         0       0       1       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+Total ram usage:        1 bytes
+ Hardware stack levels used:    1
+ Hardware stack levels required when called:    6
+ This function calls:
+		Nothing
+ This function is called by:
+		_main
+ This function uses a non-reentrant model
+
+
+ *************** function _init_adc *****************
+ Defined at:
+		line 780 in file "main.c"
+ Parameters:    Size  Location     Type
+		None
+ Auto vars:     Size  Location     Type
+		None
+ Return value:  Size  Location     Type
+                  1    wreg      void 
+ Registers used:
+		wreg, status,2
+ Tracked objects:
+		On entry : 
+		On exit  : 
+		Unchanged: 
+ Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7   BANK8   BANK9  BANK10  BANK11  BANK12  BANK13  BANK14  BANK15
+      Params:         0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Locals:         0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Temps:          0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Totals:         0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+Total ram usage:        0 bytes
+ Hardware stack levels used:    1
+ Hardware stack levels required when called:    6
+ This function calls:
+		Nothing
+ This function is called by:
+		_main
+ This function uses a non-reentrant model
+
+
+ *************** function _init_7segment *****************
+ Defined at:
+		line 896 in file "main.c"
+ Parameters:    Size  Location     Type
+		None
+ Auto vars:     Size  Location     Type
+		None
+ Return value:  Size  Location     Type
+                  1    wreg      void 
+ Registers used:
+		wreg, status,2
+ Tracked objects:
+		On entry : 
+		On exit  : 
+		Unchanged: 
+ Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7   BANK8   BANK9  BANK10  BANK11  BANK12  BANK13  BANK14  BANK15
+      Params:         0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Locals:         0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Temps:          0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Totals:         0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+Total ram usage:        0 bytes
+ Hardware stack levels used:    1
+ Hardware stack levels required when called:    6
+ This function calls:
+		Nothing
+ This function is called by:
+		_main
+ This function uses a non-reentrant model
+
+
+ *************** function _highPriorityISR *****************
+ Defined at:
+		line 591 in file "main.c"
+ Parameters:    Size  Location     Type
+		None
+ Auto vars:     Size  Location     Type
+  curr_rb4        1   86[COMRAM] unsigned char 
+  adc_result      2   87[COMRAM] unsigned int 
+ Return value:  Size  Location     Type
+                  1    wreg      void 
+ Registers used:
+		wreg, fsr1l, fsr1h, fsr2l, fsr2h, status,2, status,0, tblptrl, tblptrh, tblptru, prodl, prodh, cstack
+ Tracked objects:
+		On entry : 
+		On exit  : 
+		Unchanged: 
+ Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7   BANK8   BANK9  BANK10  BANK11  BANK12  BANK13  BANK14  BANK15
+      Params:         0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Locals:         3       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Temps:          0      12       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Totals:         3      12       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+Total ram usage:       15 bytes
+ Hardware stack levels used:    1
+ Hardware stack levels required when called:    5
+ This function calls:
+		_display_7segment
+		_process_command
+		_sendMessage
+		_transmitData
+ This function is called by:
+		Interrupt level 2
+ This function uses a non-reentrant model
+
+
+ *************** function _transmitData *****************
+ Defined at:
+		line 569 in file "main.c"
+ Parameters:    Size  Location     Type
+		None
+ Auto vars:     Size  Location     Type
+		None
+ Return value:  Size  Location     Type
+                  1    wreg      void 
+ Registers used:
+		wreg, fsr2l, fsr2h, status,2, status,0
+ Tracked objects:
+		On entry : 
+		On exit  : 
+		Unchanged: 
+ Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7   BANK8   BANK9  BANK10  BANK11  BANK12  BANK13  BANK14  BANK15
+      Params:         0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Locals:         0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Temps:          0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Totals:         0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+Total ram usage:        0 bytes
+ Hardware stack levels used:    1
+ This function calls:
+		Nothing
+ This function is called by:
+		_highPriorityISR
+ This function uses a non-reentrant model
+
+
+ *************** function _sendMessage *****************
+ Defined at:
+		line 369 in file "main.c"
+ Parameters:    Size  Location     Type
+		None
+ Auto vars:     Size  Location     Type
+  i               2   73[COMRAM] int 
+ Return value:  Size  Location     Type
+                  1    wreg      void 
+ Registers used:
+		wreg, fsr1l, fsr1h, fsr2l, fsr2h, status,2, status,0, prodl, prodh, cstack
+ Tracked objects:
+		On entry : 
+		On exit  : 
+		Unchanged: 
+ Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7   BANK8   BANK9  BANK10  BANK11  BANK12  BANK13  BANK14  BANK15
+      Params:         0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Locals:         2       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Temps:          2       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Totals:         4       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+Total ram usage:        4 bytes
+ Hardware stack levels used:    1
+ Hardware stack levels required when called:    3
+ This function calls:
+		___awmod
+		_handle_message_type
+		i2___wmul
+ This function is called by:
+		_highPriorityISR
+ This function uses a non-reentrant model
+
+
+ *************** function _process_command *****************
+ Defined at:
+		line 405 in file "main.c"
+ Parameters:    Size  Location     Type
+  buf             2   77[COMRAM] PTR volatile unsigned ch
+		 -> command_text(16), 
+  len             1   79[COMRAM] unsigned char 
+ Auto vars:     Size  Location     Type
+  duration_ms     4   20[BANK0 ] unsigned long 
+  parked_car      2   27[BANK0 ] PTR struct .
+		 -> NULL(0), parked_cars(400), 
+  spot            2   55[BANK0 ] int 
+  j               2   51[BANK0 ] int 
+  s               2   47[BANK0 ] int 
+  lvl             2   53[BANK0 ] int 
+  i               2   49[BANK0 ] int 
+  l               2   45[BANK0 ] int 
+  i               2   25[BANK0 ] int 
+  lvl_idx         2   33[BANK0 ] int 
+  spot            2   31[BANK0 ] int 
+  plate           2   29[BANK0 ] int 
+  level           1   24[BANK0 ] unsigned char 
+  plate           2   37[BANK0 ] int 
+  found           2   18[BANK0 ] int 
+  plate           2   57[BANK0 ] int 
+  sub_spot        2   43[BANK0 ] int 
+  sub_level       2   41[BANK0 ] int 
+  is_subscribe    2   39[BANK0 ] int 
+  parked          2   35[BANK0 ] int 
+ Return value:  Size  Location     Type
+                  1    wreg      void 
+ Registers used:
+		wreg, fsr1l, fsr1h, fsr2l, fsr2h, status,2, status,0, prodl, prodh, cstack
+ Tracked objects:
+		On entry : 
+		On exit  : 
+		Unchanged: 
+ Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7   BANK8   BANK9  BANK10  BANK11  BANK12  BANK13  BANK14  BANK15
+      Params:         3       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Locals:         0      41       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Temps:          6       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Totals:         9      41       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+Total ram usage:       50 bytes
+ Hardware stack levels used:    1
+ Hardware stack levels required when called:    4
+ This function calls:
+		___lldiv
+		___lmul
+		_add_to_car_queue
+		_find_parked_car
+		_handle_message_type
+		_level_to_index
+		_process_next_car_in_queue
+		_remove_parked_car
+		i2___wmul
+ This function is called by:
+		_highPriorityISR
+ This function uses a non-reentrant model
+
+
+ *************** function _remove_parked_car *****************
+ Defined at:
+		line 130 in file "main.c"
+ Parameters:    Size  Location     Type
+  plate           2    6[COMRAM] int 
+ Auto vars:     Size  Location     Type
+  j               2   15[COMRAM] int 
+  i               2   13[COMRAM] int 
+ Return value:  Size  Location     Type
+                  1    wreg      void 
+ Registers used:
+		wreg, fsr1l, fsr1h, fsr2l, fsr2h, status,2, status,0, prodl, prodh, cstack
+ Tracked objects:
+		On entry : 
+		On exit  : 
+		Unchanged: 
+ Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7   BANK8   BANK9  BANK10  BANK11  BANK12  BANK13  BANK14  BANK15
+      Params:         2       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Locals:         4       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Temps:          5       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Totals:        11       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+Total ram usage:       11 bytes
+ Hardware stack levels used:    1
+ Hardware stack levels required when called:    1
+ This function calls:
+		i2___wmul
+ This function is called by:
+		_process_command
+ This function uses a non-reentrant model
+
+
+ *************** function _process_next_car_in_queue *****************
+ Defined at:
+		line 166 in file "main.c"
+ Parameters:    Size  Location     Type
+		None
+ Auto vars:     Size  Location     Type
+  spot            2   16[BANK0 ] int 
+  s               2   10[BANK0 ] int 
+  lvl             2   12[BANK0 ] int 
+  l               2    8[BANK0 ] int 
+  waiting_car     2   14[BANK0 ] PTR struct .
+		 -> car_queue(160), 
+  sub_spot        2    6[BANK0 ] int 
+  sub_level       2    4[BANK0 ] int 
+  has_subscrip    2    2[BANK0 ] int 
+  parked          2    0[BANK0 ] int 
+ Return value:  Size  Location     Type
+                  1    wreg      void 
+ Registers used:
+		wreg, fsr1l, fsr1h, fsr2l, fsr2h, status,2, status,0, prodl, prodh, cstack
+ Tracked objects:
+		On entry : 
+		On exit  : 
+		Unchanged: 
+ Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7   BANK8   BANK9  BANK10  BANK11  BANK12  BANK13  BANK14  BANK15
+      Params:         0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Locals:         0      18       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Temps:          6       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Totals:         6      18       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+Total ram usage:       24 bytes
+ Hardware stack levels used:    1
+ Hardware stack levels required when called:    3
+ This function calls:
+		_handle_message_type
+		_remove_from_car_queue
+		i2___wmul
+ This function is called by:
+		_process_command
+ This function uses a non-reentrant model
+
+
+ *************** function _remove_from_car_queue *****************
+ Defined at:
+		line 158 in file "main.c"
+ Parameters:    Size  Location     Type
+		None
+ Auto vars:     Size  Location     Type
+		None
+ Return value:  Size  Location     Type
+                  1    wreg      void 
+ Registers used:
+		wreg, status,2, status,0
+ Tracked objects:
+		On entry : 
+		On exit  : 
+		Unchanged: 
+ Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7   BANK8   BANK9  BANK10  BANK11  BANK12  BANK13  BANK14  BANK15
+      Params:         0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Locals:         0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Temps:          2       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Totals:         2       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+Total ram usage:        2 bytes
+ Hardware stack levels used:    1
+ This function calls:
+		Nothing
+ This function is called by:
+		_process_next_car_in_queue
+ This function uses a non-reentrant model
+
+
+ *************** function _handle_message_type *****************
+ Defined at:
+		line 277 in file "main.c"
+ Parameters:    Size  Location     Type
+  message_code    2   22[COMRAM] int 
+ Auto vars:     Size  Location     Type
+  reserved_msg   11   36[COMRAM] unsigned char [11]
+  parking_fee_   12   59[COMRAM] unsigned char [12]
+  parking_spac   12   47[COMRAM] unsigned char [12]
+  empty_msg       8   28[COMRAM] unsigned char [8]
+ Return value:  Size  Location     Type
+                  1    wreg      void 
+ Registers used:
+		wreg, fsr1l, fsr1h, fsr2l, fsr2h, status,2, status,0, prodl, prodh, cstack
+ Tracked objects:
+		On entry : 
+		On exit  : 
+		Unchanged: 
+ Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7   BANK8   BANK9  BANK10  BANK11  BANK12  BANK13  BANK14  BANK15
+      Params:         2       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Locals:        43       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Temps:          4       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Totals:        49       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+Total ram usage:       49 bytes
+ Hardware stack levels used:    1
+ Hardware stack levels required when called:    2
+ This function calls:
+		___awdiv
+		___awmod
+		_enqueueMessage
+ This function is called by:
+		_process_next_car_in_queue
+		_sendMessage
+		_process_command
+ This function uses a non-reentrant model
+
+
+ *************** function _enqueueMessage *****************
+ Defined at:
+		line 258 in file "main.c"
+ Parameters:    Size  Location     Type
+  msg             2   14[COMRAM] PTR unsigned char 
+		 -> handle_message_type@reserved_msg(11), handle_message_type@parking_fee_msg(12), handle_message_type@parking_space_msg(12), handle_message_type@empty_msg(8), 
+  len             2   16[COMRAM] int 
+ Auto vars:     Size  Location     Type
+  i               2   20[COMRAM] int 
+ Return value:  Size  Location     Type
+                  1    wreg      void 
+ Registers used:
+		wreg, fsr1l, fsr1h, fsr2l, fsr2h, status,2, status,0, prodl, prodh, cstack
+ Tracked objects:
+		On entry : 
+		On exit  : 
+		Unchanged: 
+ Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7   BANK8   BANK9  BANK10  BANK11  BANK12  BANK13  BANK14  BANK15
+      Params:         4       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Locals:         2       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Temps:          2       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Totals:         8       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+Total ram usage:        8 bytes
+ Hardware stack levels used:    1
+ Hardware stack levels required when called:    1
+ This function calls:
+		___awmod
+		i2___wmul
+ This function is called by:
+		_handle_message_type
+ This function uses a non-reentrant model
+
+
+ *************** function _find_parked_car *****************
+ Defined at:
+		line 120 in file "main.c"
+ Parameters:    Size  Location     Type
+  plate           2    6[COMRAM] int 
+ Auto vars:     Size  Location     Type
+  i               2   10[COMRAM] int 
+ Return value:  Size  Location     Type
+                  2    6[COMRAM] PTR struct .
+ Registers used:
+		wreg, fsr2l, fsr2h, status,2, status,0, prodl, prodh, cstack
+ Tracked objects:
+		On entry : 
+		On exit  : 
+		Unchanged: 
+ Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7   BANK8   BANK9  BANK10  BANK11  BANK12  BANK13  BANK14  BANK15
+      Params:         2       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Locals:         2       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Temps:          2       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Totals:         6       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+Total ram usage:        6 bytes
+ Hardware stack levels used:    1
+ Hardware stack levels required when called:    1
+ This function calls:
+		i2___wmul
+ This function is called by:
+		_process_command
+ This function uses a non-reentrant model
+
+
+ *************** function _add_to_car_queue *****************
+ Defined at:
+		line 144 in file "main.c"
+ Parameters:    Size  Location     Type
+  plate           2    6[COMRAM] int 
+  is_subscribe    1    8[COMRAM] unsigned char 
+ Auto vars:     Size  Location     Type
+		None
+ Return value:  Size  Location     Type
+                  1    wreg      void 
+ Registers used:
+		wreg, fsr2l, fsr2h, status,2, status,0, prodl, prodh, cstack
+ Tracked objects:
+		On entry : 
+		On exit  : 
+		Unchanged: 
+ Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7   BANK8   BANK9  BANK10  BANK11  BANK12  BANK13  BANK14  BANK15
+      Params:         3       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Locals:         0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Temps:          2       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Totals:         5       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+Total ram usage:        5 bytes
+ Hardware stack levels used:    1
+ Hardware stack levels required when called:    1
+ This function calls:
+		i2___wmul
+ This function is called by:
+		_process_command
+ This function uses a non-reentrant model
+
+
+ *************** function ___lmul *****************
+ Defined at:
+		line 15 in file "/opt/microchip/xc8/v2.30/pic/sources/c99/common/Umul32.c"
+ Parameters:    Size  Location     Type
+  multiplier      4    0[COMRAM] unsigned long 
+  multiplicand    4    4[COMRAM] unsigned long 
+ Auto vars:     Size  Location     Type
+  product         4    8[COMRAM] unsigned long 
+ Return value:  Size  Location     Type
+                  4    0[COMRAM] unsigned long 
+ Registers used:
+		wreg, status,2, status,0
+ Tracked objects:
+		On entry : 
+		On exit  : 
+		Unchanged: 
+ Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7   BANK8   BANK9  BANK10  BANK11  BANK12  BANK13  BANK14  BANK15
+      Params:         8       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Locals:         4       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Temps:          0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Totals:        12       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+Total ram usage:       12 bytes
+ Hardware stack levels used:    1
+ This function calls:
+		Nothing
+ This function is called by:
+		_process_command
+ This function uses a non-reentrant model
+
+
+ *************** function ___lldiv *****************
+ Defined at:
+		line 7 in file "/opt/microchip/xc8/v2.30/pic/sources/c99/common/__lldiv.c"
+ Parameters:    Size  Location     Type
+  dividend        4    0[COMRAM] unsigned long 
+  divisor         4    4[COMRAM] unsigned long 
+ Auto vars:     Size  Location     Type
+  quotient        4    8[COMRAM] unsigned long 
+  counter         1   12[COMRAM] unsigned char 
+ Return value:  Size  Location     Type
+                  4    0[COMRAM] unsigned long 
+ Registers used:
+		wreg, status,2, status,0
+ Tracked objects:
+		On entry : 
+		On exit  : 
+		Unchanged: 
+ Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7   BANK8   BANK9  BANK10  BANK11  BANK12  BANK13  BANK14  BANK15
+      Params:         8       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Locals:         5       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Temps:          0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Totals:        13       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+Total ram usage:       13 bytes
+ Hardware stack levels used:    1
+ This function calls:
+		Nothing
+ This function is called by:
+		_process_command
+ This function uses a non-reentrant model
+
+
+ *************** function _display_7segment *****************
+ Defined at:
+		line 876 in file "main.c"
+ Parameters:    Size  Location     Type
+		None
+ Auto vars:     Size  Location     Type
+  empty_count     2   28[COMRAM] int 
+ Return value:  Size  Location     Type
+                  1    wreg      void 
+ Registers used:
+		wreg, fsr1l, fsr1h, fsr2l, fsr2h, status,2, status,0, tblptrl, tblptrh, tblptru, prodl, prodh, cstack
+ Tracked objects:
+		On entry : 
+		On exit  : 
+		Unchanged: 
+ Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7   BANK8   BANK9  BANK10  BANK11  BANK12  BANK13  BANK14  BANK15
+      Params:         0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Locals:         2       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Temps:          0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Totals:         2       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+Total ram usage:        2 bytes
+ Hardware stack levels used:    1
+ Hardware stack levels required when called:    2
+ This function calls:
+		_get_empty_spaces_for_level
+		_refresh_display_2digits
+		_refresh_display_full
+ This function is called by:
+		_highPriorityISR
+ This function uses a non-reentrant model
+
+
+ *************** function _refresh_display_full *****************
+ Defined at:
+		line 838 in file "main.c"
+ Parameters:    Size  Location     Type
+  value           2   14[COMRAM] int 
+ Auto vars:     Size  Location     Type
+  i               2   26[COMRAM] int 
+  digits          8   18[COMRAM] int [4]
+ Return value:  Size  Location     Type
+                  1    wreg      void 
+ Registers used:
+		wreg, fsr1l, fsr1h, fsr2l, fsr2h, status,2, status,0, tblptrl, tblptrh, tblptru, cstack
+ Tracked objects:
+		On entry : 
+		On exit  : 
+		Unchanged: 
+ Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7   BANK8   BANK9  BANK10  BANK11  BANK12  BANK13  BANK14  BANK15
+      Params:         2       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Locals:        10       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Temps:          2       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Totals:        14       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+Total ram usage:       14 bytes
+ Hardware stack levels used:    1
+ Hardware stack levels required when called:    1
+ This function calls:
+		___awdiv
+		___awmod
+ This function is called by:
+		_display_7segment
+ This function uses a non-reentrant model
+
+
+ *************** function _refresh_display_2digits *****************
+ Defined at:
+		line 858 in file "main.c"
+ Parameters:    Size  Location     Type
+  value           2   14[COMRAM] int 
+ Auto vars:     Size  Location     Type
+  ones            2   19[COMRAM] int 
+  tens            2   17[COMRAM] int 
+ Return value:  Size  Location     Type
+                  1    wreg      void 
+ Registers used:
+		wreg, status,2, status,0, tblptrl, tblptrh, tblptru, cstack
+ Tracked objects:
+		On entry : 
+		On exit  : 
+		Unchanged: 
+ Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7   BANK8   BANK9  BANK10  BANK11  BANK12  BANK13  BANK14  BANK15
+      Params:         2       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Locals:         4       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Temps:          1       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Totals:         7       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+Total ram usage:        7 bytes
+ Hardware stack levels used:    1
+ Hardware stack levels required when called:    1
+ This function calls:
+		___awdiv
+		___awmod
+ This function is called by:
+		_display_7segment
+ This function uses a non-reentrant model
+
+
+ *************** function ___awmod *****************
+ Defined at:
+		line 7 in file "/opt/microchip/xc8/v2.30/pic/sources/c99/common/awmod.c"
+ Parameters:    Size  Location     Type
+  dividend        2    8[COMRAM] int 
+  divisor         2   10[COMRAM] int 
+ Auto vars:     Size  Location     Type
+  sign            1   13[COMRAM] unsigned char 
+  counter         1   12[COMRAM] unsigned char 
+ Return value:  Size  Location     Type
+                  2    8[COMRAM] int 
+ Registers used:
+		wreg, status,2, status,0
+ Tracked objects:
+		On entry : 
+		On exit  : 
+		Unchanged: 
+ Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7   BANK8   BANK9  BANK10  BANK11  BANK12  BANK13  BANK14  BANK15
+      Params:         4       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Locals:         2       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Temps:          0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Totals:         6       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+Total ram usage:        6 bytes
+ Hardware stack levels used:    1
+ This function calls:
+		Nothing
+ This function is called by:
+		_enqueueMessage
+		_handle_message_type
+		_sendMessage
+		_refresh_display_full
+		_refresh_display_2digits
+ This function uses a non-reentrant model
+
+
+ *************** function ___awdiv *****************
+ Defined at:
+		line 7 in file "/opt/microchip/xc8/v2.30/pic/sources/c99/common/awdiv.c"
+ Parameters:    Size  Location     Type
+  dividend        2    0[COMRAM] int 
+  divisor         2    2[COMRAM] int 
+ Auto vars:     Size  Location     Type
+  quotient        2    6[COMRAM] int 
+  sign            1    5[COMRAM] unsigned char 
+  counter         1    4[COMRAM] unsigned char 
+ Return value:  Size  Location     Type
+                  2    0[COMRAM] int 
+ Registers used:
+		wreg, status,2, status,0
+ Tracked objects:
+		On entry : 
+		On exit  : 
+		Unchanged: 
+ Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7   BANK8   BANK9  BANK10  BANK11  BANK12  BANK13  BANK14  BANK15
+      Params:         4       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Locals:         4       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Temps:          0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Totals:         8       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+Total ram usage:        8 bytes
+ Hardware stack levels used:    1
+ This function calls:
+		Nothing
+ This function is called by:
+		_handle_message_type
+		_refresh_display_full
+		_refresh_display_2digits
+ This function uses a non-reentrant model
+
+
+ *************** function _get_empty_spaces_for_level *****************
+ Defined at:
+		line 825 in file "main.c"
+ Parameters:    Size  Location     Type
+  level           1    wreg     unsigned char 
+ Auto vars:     Size  Location     Type
+  level           1   14[COMRAM] unsigned char 
+  spot            2   17[COMRAM] int 
+  count           2   15[COMRAM] int 
+  level_idx       2   12[COMRAM] int 
+ Return value:  Size  Location     Type
+                  2    6[COMRAM] int 
+ Registers used:
+		wreg, fsr2l, fsr2h, status,2, status,0, prodl, prodh, cstack
+ Tracked objects:
+		On entry : 
+		On exit  : 
+		Unchanged: 
+ Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7   BANK8   BANK9  BANK10  BANK11  BANK12  BANK13  BANK14  BANK15
+      Params:         2       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Locals:         7       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Temps:          4       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Totals:        13       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+Total ram usage:       13 bytes
+ Hardware stack levels used:    1
+ Hardware stack levels required when called:    1
+ This function calls:
+		_level_to_index
+		i2___wmul
+ This function is called by:
+		_display_7segment
+ This function uses a non-reentrant model
+
+
+ *************** function i2___wmul *****************
+ Defined at:
+		line 15 in file "/opt/microchip/xc8/v2.30/pic/sources/c99/common/Umul16.c"
+ Parameters:    Size  Location     Type
+  multiplier      2    0[COMRAM] unsigned int 
+  multiplicand    2    2[COMRAM] unsigned int 
+ Auto vars:     Size  Location     Type
+  product         2    4[COMRAM] unsigned int 
+ Return value:  Size  Location     Type
+                  2    0[COMRAM] unsigned int 
+ Registers used:
+		wreg, status,2, status,0, prodl, prodh
+ Tracked objects:
+		On entry : 
+		On exit  : 
+		Unchanged: 
+ Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7   BANK8   BANK9  BANK10  BANK11  BANK12  BANK13  BANK14  BANK15
+      Params:         4       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Locals:         2       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Temps:          0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Totals:         6       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+Total ram usage:        6 bytes
+ Hardware stack levels used:    1
+ This function calls:
+		Nothing
+ This function is called by:
+		_find_parked_car
+		_remove_parked_car
+		_add_to_car_queue
+		_process_next_car_in_queue
+		_enqueueMessage
+		_sendMessage
+		_process_command
+		_get_empty_spaces_for_level
+ This function uses a non-reentrant model
+
+
+ *************** function _level_to_index *****************
+ Defined at:
+		line 100 in file "main.c"
+ Parameters:    Size  Location     Type
+  level           1    wreg     unsigned char 
+ Auto vars:     Size  Location     Type
+  level           1    4[COMRAM] unsigned char 
+ Return value:  Size  Location     Type
+                  2    0[COMRAM] int 
+ Registers used:
+		wreg, status,2, status,0
+ Tracked objects:
+		On entry : 
+		On exit  : 
+		Unchanged: 
+ Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7   BANK8   BANK9  BANK10  BANK11  BANK12  BANK13  BANK14  BANK15
+      Params:         2       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Locals:         1       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Temps:          2       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+      Totals:         5       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+Total ram usage:        5 bytes
+ Hardware stack levels used:    1
+ This function calls:
+		Nothing
+ This function is called by:
+		_process_command
+		_get_empty_spaces_for_level
+ This function uses a non-reentrant model
+
+
+
+MODULE INFORMATION
+
+Module		Function		Class		Link	Load	Size
+/opt/microchip/xc8/v2.30/pic/sources/c99/common/Umul32.c
+		___lmul        		CODE           	351E	0000	106
+
+/opt/microchip/xc8/v2.30/pic/sources/c99/common/Umul32.c estimated size: 106
+
+/opt/microchip/xc8/v2.30/pic/sources/c99/common/__lldiv.c
+		___lldiv       		CODE           	311C	0000	164
+
+/opt/microchip/xc8/v2.30/pic/sources/c99/common/__lldiv.c estimated size: 164
+
+/opt/microchip/xc8/v2.30/pic/sources/c99/common/awmod.c
+		___awmod       		CODE           	306C	0000	176
+
+/opt/microchip/xc8/v2.30/pic/sources/c99/common/awmod.c estimated size: 176
+
+shared
+		i2___wmul      		CODE           	36EE	0000	38
+		__initialization		CODE           	31C0	0000	142
+		_SEGMENT_CODES 		SMALLCONST     	1001	0000	10
+
+shared estimated size: 190
+
+/opt/microchip/xc8/v2.30/pic/sources/c99/common/awdiv.c
+		___awdiv       		CODE           	2FA8	0000	196
+
+/opt/microchip/xc8/v2.30/pic/sources/c99/common/awdiv.c estimated size: 196
+
+/opt/microchip/xc8/v2.30/pic/sources/c99/common/Umul16.c
+		___wmul        		CODE           	36C6	0000	40
+
+/opt/microchip/xc8/v2.30/pic/sources/c99/common/Umul16.c estimated size: 40
+
+main.c
+		_init_int      		CODE           	3588	0000	88
+		_init_reserved 		CODE           	32F0	0000	148
+		_main          		CODE           	3714	0000	36
+		_display_7segment		CODE           	3638	0000	86
+		_add_to_car_queue		CODE           	2CEA	0000	258
+		_get_empty_spaces_for_level		CODE           	3258	0000	152
+		_remove_parked_car		CODE           	2BE8	0000	258
+		_refresh_display_2digits		CODE           	2ED6	0000	210
+		_handle_message_type		CODE           	2370	0000	848
+		_highPriorityISR		CODE           	0008	0000	664
+		_level_to_index		CODE           	34AC	0000	114
+		_process_next_car_in_queue		CODE           	1DDA	0000	1430
+		_init_adc      		CODE           	375C	0000	30
+		_init_7segment 		CODE           	377A	0000	28
+		_process_command		CODE           	100C	0000	3534
+		_remove_from_car_queue		CODE           	368E	0000	56
+		_refresh_display_full		CODE           	2952	0000	374
+		_enqueueMessage		CODE           	2DEC	0000	234
+		_init_parking_lot		CODE           	3384	0000	148
+		_find_parked_car		CODE           	3418	0000	148
+		_sendMessage   		CODE           	2AC8	0000	288
+		_transmitData  		CODE           	35E0	0000	88
+
+main.c estimated size: 9220
+
